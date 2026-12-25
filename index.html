@@ -1,32 +1,614 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="id">
 <head>
-<script nonce="1w6cobEhNSHt0CKuZW71qQ">window['ppConfig'] = {productName: '26981ed0d57bbad37e728ff58134270c', deleteIsEnforced:  false , sealIsEnforced:  false , heartbeatRate:  0.5 , periodicReportingRateMillis:  60000.0 , disableAllReporting:  false };(function(){'use strict';function k(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}}function l(a){var b=typeof Symbol!="undefined"&&Symbol.iterator&&a[Symbol.iterator];if(b)return b.call(a);if(typeof a.length=="number")return{next:k(a)};throw Error(String(a)+" is not an iterable or ArrayLike");}function m(a,b){var c;b&&!b.done&&(c=a["return"])&&c.call(a)}
-var n=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a};function p(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error("Cannot find global object");}var q=p(this);
-function r(a,b){if(b)a:{var c=q;a=a.split(".");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&n(c,a,{configurable:!0,writable:!0,value:b})}}r("Object.is",function(a){return a?a:function(b,c){return b===c?b!==0||1/b===1/c:b!==b&&c!==c}});
-r("Array.prototype.includes",function(a){return a?a:function(b,c){var d=this;d instanceof String&&(d=String(d));var e=d.length;c=c||0;for(c<0&&(c=Math.max(c+e,0));c<e;c++){var f=d[c];if(f===b||Object.is(f,b))return!0}return!1}});
-r("String.prototype.includes",function(a){return a?a:function(b,c){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(b instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(b,c||0)!==-1}});function t(a,b,c){a("https://csp.withgoogle.com/csp/proto/"+encodeURIComponent(b),JSON.stringify(c))}function u(){var a;if((a=window.ppConfig)==null?0:a.disableAllReporting)return function(){};var b,c,d,e;return(e=(b=window)==null?void 0:(c=b.navigator)==null?void 0:(d=c.sendBeacon)==null?void 0:d.bind(navigator))!=null?e:v}function v(a,b){var c=new XMLHttpRequest;c.open("POST",a);c.send(b)}
-function w(){var a=(x=Object.prototype)==null?void 0:x.__lookupGetter__("__proto__"),b=y,c=z;return function(){var d=a.call(this),e,f,g,h;t(c,b,{type:"ACCESS_GET",origin:(f=window.location.origin)!=null?f:"unknown",report:{className:(g=d==null?void 0:(e=d.constructor)==null?void 0:e.name)!=null?g:"unknown",stackTrace:(h=Error().stack)!=null?h:"unknown"}});return d}}
-function A(){var a=(B=Object.prototype)==null?void 0:B.__lookupSetter__("__proto__"),b=y,c=z;return function(d){d=a.call(this,d);var e,f,g,h;t(c,b,{type:"ACCESS_SET",origin:(f=window.location.origin)!=null?f:"unknown",report:{className:(g=d==null?void 0:(e=d.constructor)==null?void 0:e.name)!=null?g:"unknown",stackTrace:(h=Error().stack)!=null?h:"unknown"}});return d}}function C(a,b){D(a.productName,b);setInterval(function(){D(a.productName,b)},a.periodicReportingRateMillis)}
-var E="constructor __defineGetter__ __defineSetter__ hasOwnProperty __lookupGetter__ __lookupSetter__ isPrototypeOf propertyIsEnumerable toString valueOf __proto__ toLocaleString x_ngfn_x".split(" "),F=E.concat,G=navigator.userAgent.match(/Firefox\/([0-9]+)\./),H=(!G||G.length<2?0:Number(G[1])<75)?["toSource"]:[],I;if(H instanceof Array)I=H;else{for(var J=l(H),K,L=[];!(K=J.next()).done;)L.push(K.value);I=L}var M=F.call(E,I),N=[];
-function D(a,b){var c=[],d=l(Object.getOwnPropertyNames(Object.prototype)),e=d.next();try{for(;!e.done;e=d.next()){var f=e.value;M.includes(f)||N.includes(f)||c.push(f)}}finally{m(d,e)}e=Object.prototype;d=[];for(f=0;f<c.length;f++){var g=c[f];d[f]={name:g,descriptor:Object.getOwnPropertyDescriptor(Object.prototype,g),type:typeof e[g]}}if(d.length!==0){c=l(d);e=c.next();try{for(;!e.done;e=c.next())N.push(e.value.name)}finally{m(c,e)}var h;t(b,a,{type:"SEAL",origin:(h=window.location.origin)!=null?
-h:"unknown",report:{blockers:d}})}};var O=Math.random(),P=u(),Q=window.ppConfig;Q&&(Q.disableAllReporting||Q.deleteIsEnforced&&Q.sealIsEnforced||O<Q.heartbeatRate&&t(P,Q.productName,{origin:window.location.origin,type:"HEARTBEAT"}));var z=u(),R=window.ppConfig;if(R)if(R.deleteIsEnforced)delete Object.prototype.__proto__;else if(!R.disableAllReporting){var y=R.productName;try{var x,B;Object.defineProperty(Object.prototype,"__proto__",{enumerable:!1,get:w(),set:A()})}catch(a){}}
-(function(){var a=u(),b=window.ppConfig;b&&(b.sealIsEnforced?Object.seal(Object.prototype):b.disableAllReporting||(document.readyState!=="loading"?C(b,a):document.addEventListener("DOMContentLoaded",function(){C(b,a)})))})();}).call(this);
-</script><meta name="chromevox" content-script="no">
-<title>Simulasi TKA - SMPN 2 Banawa</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" nonce="uRktU2lyiLPJ46ljnv0T8w"><link rel="stylesheet" href="/static/macros/client/css/2208734863-mae_html_css_ltr.css">
-<script type="text/javascript" src="/static/macros/client/js/1217361252-warden_bin_i18n_warden.js" nonce="1w6cobEhNSHt0CKuZW71qQ"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi TKA - SMPN 2 Banawa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #2f69a8;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.14) 1.25px, transparent 1.25px),
+        linear-gradient(180deg, #275b96 0%, #3a75b5 55%, #2d639e 100%);
+      background-size: 24px 24px, 100% 100%;
+    }
+    .tka-header {
+      background: linear-gradient(180deg, #1f4f85 0%, #2c629e 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .tka-card {
+      background: #ffffff;
+      box-shadow: 0 18px 40px rgba(13, 35, 64, 0.25);
+    }
+    .cap-badge {
+      width: 72px;
+      height: 72px;
+      border-radius: 9999px;
+      background: #3d75b0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: -56px auto 14px;
+      box-shadow: 0 8px 18px rgba(31, 79, 133, 0.28);
+      border: 4px solid #ffffff;
+    }
+    @media print {
+      body { background: #fff !important; }
+      body * { visibility: hidden; }
+      #certificate-modal, #certificate-card, #certificate-card * { visibility: visible; }
+      #certificate-modal { position: fixed; inset: 0; background: #fff !important; }
+      #certificate-card { box-shadow: none; border: 3px solid #1f4f85; width: 100%; max-width: none; }
+      .no-print { display: none !important; }
+      @page { size: A4 landscape; margin: 10mm; }
+    }
+  </style>
 </head>
-<body>
-<table id="warning-bar-table" class="full_size" cellspacing="0" cellpadding="0"><tr><td><div id="warning" class="warning-bar"></div></td></tr><tr><td style="height: 100%"><iframe id="sandboxFrame" title="Simulasi TKA - SMPN 2 Banawa" allow="accelerometer *; autoplay *; clipboard-read *; clipboard-write *; encrypted-media *; fullscreen *; geolocation *; gyroscope *; local-network-access *; magnetometer *; midi *; payment *; picture-in-picture *; screen-wake-lock *; sync-xhr *; web-share *" sandbox="allow-downloads allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation allow-storage-access-by-user-activation">
-</iframe>
-</td></tr></table><script nonce="1w6cobEhNSHt0CKuZW71qQ">
-(function() {
-var el = document.getElementById('sandboxFrame');
-el.onload = function() {
-goog.script.init("\x7b\x22functionNames\x22:\x5b\x22doGet\x22,\x22doPost\x22,\x22apiGetSheetData\x22,\x22apiGetMonitoringLog\x22,\x22apiGetMonitoringNilai\x22,\x22apiLoginSiswa\x22,\x22apiLoginGuru\x22,\x22apiSubmitScore\x22,\x22apiLogAktivitas\x22\x5d,\x22sandboxMode\x22:\x22IFRAME_SANDBOX\x22,\x22callbackTimeout\x22:390000,\x22deploymentId\x22:\x22AKfycbys_7RRT1nTcTf2SQjhyp4NzFR6R-r9xxJ_1PZv1x3sz4IJORrFQF-r5b2e7SJSE-ZA\x22,\x22eei\x22:\x22\x22,\x22sandboxHost\x22:\x22https:\/\/n-lfkj34tlgg2obilyjb6afujxuu26z7wd2muc7sq-0lu-script.googleusercontent.com\x22,\x22clientSideProperties\x22:\x7b\x22google.script.sandbox.mode\x22:\x22IFRAME_SANDBOX\x22,\x22google.script.use_fetch_for_post_form\x22:true,\x22google.script.host.origin\x22:\x22https:\/\/docs.google.com\x22\x7d,\x22actionPrefix\x22:\x22\/macros\/s\/AKfycbys_7RRT1nTcTf2SQjhyp4NzFR6R-r9xxJ_1PZv1x3sz4IJORrFQF-r5b2e7SJSE-ZA\x22,\x22userHtml\x22:\x22\x3c!DOCTYPE html\x3e\\n\x3chtml lang\x3d\\\x22id\\\x22\x3e\\n\x3chead\x3e\\n  \x3cmeta charset\x3d\\\x22UTF-8\\\x22 \/\x3e\\n  \x3cmeta name\x3d\\\x22viewport\\\x22 content\x3d\\\x22width\x3ddevice-width, initial-scale\x3d1.0\\\x22 \/\x3e\\n  \x3ctitle\x3eSimulasi TKA - SMPN 2 Banawa\x3c\\\/title\x3e\\n  \x3cscript src\x3d\\\x22https:\/\/cdn.tailwindcss.com\\\x22\x3e\x3c\\\/script\x3e\\n  \x3clink href\x3d\\\x22https:\/\/fonts.googleapis.com\/css2?family\x3dInter:wght@400;500;600;700;800\x26amp;display\x3dswap\\\x22 rel\x3d\\\x22stylesheet\\\x22 \/\x3e\\n  \x3cstyle\x3e\\n    body \x7b\\n      font-family: \x27Inter\x27, sans-serif;\\n      background-color: #2f69a8;\\n      background-image:\\n        radial-gradient(rgba(255, 255, 255, 0.14) 1.25px, transparent 1.25px),\\n        linear-gradient(180deg, #275b96 0%, #3a75b5 55%, #2d639e 100%);\\n      background-size: 24px 24px, 100% 100%;\\n    \x7d\\n    .tka-header \x7b\\n      background: linear-gradient(180deg, #1f4f85 0%, #2c629e 100%);\\n      border-bottom: 1px solid rgba(255, 255, 255, 0.18);\\n    \x7d\\n    .tka-card \x7b\\n      background: #ffffff;\\n      box-shadow: 0 18px 40px rgba(13, 35, 64, 0.25);\\n    \x7d\\n    .cap-badge \x7b\\n      width: 72px;\\n      height: 72px;\\n      border-radius: 9999px;\\n      background: #3d75b0;\\n      display: flex;\\n      align-items: center;\\n      justify-content: center;\\n      margin: -56px auto 14px;\\n      box-shadow: 0 8px 18px rgba(31, 79, 133, 0.28);\\n      border: 4px solid #ffffff;\\n    \x7d\\n    @media print \x7b\\n      body \x7b background: #fff !important; \x7d\\n      body * \x7b visibility: hidden; \x7d\\n      #certificate-modal, #certificate-card, #certificate-card * \x7b visibility: visible; \x7d\\n      #certificate-modal \x7b position: fixed; inset: 0; background: #fff !important; \x7d\\n      #certificate-card \x7b box-shadow: none; border: 3px solid #1f4f85; width: 100%; max-width: none; \x7d\\n      .no-print \x7b display: none !important; \x7d\\n      @page \x7b size: A4 landscape; margin: 10mm; \x7d\\n    \x7d\\n  \x3c\\\/style\x3e\\n\x3c\\\/head\x3e\\n\x3cbody class\x3d\\\x22min-h-screen flex flex-col text-slate-800\\\x22\x3e\\n\\n  \\n  \x3cheader class\x3d\\\x22tka-header text-white\\\x22\x3e\\n    \x3cdiv class\x3d\\\x22max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22flex items-center gap-3\\\x22\x3e\\n        \x3cimg src\x3d\\\x22https:\/\/upload.wikimedia.org\/wikipedia\/commons\/e\/eb\/Logo-Tut-Wuri-Handayani-PNG-Warna.png\\\x22 alt\x3d\\\x22Logo Tut Wuri Handayani\\\x22 class\x3d\\\x22h-12 w-12 object-contain bg-white\/95 rounded-full p-1\\\x22 \/\x3e\\n        \x3cdiv\x3e\\n          \x3cdiv class\x3d\\\x22text-lg sm:text-xl font-extrabold tracking-wide leading-tight\\\x22\x3eSMPN 2 BANAWA\x3c\\\/div\x3e\\n          \x3cdiv class\x3d\\\x22text-\x5b11px\x5d sm:text-xs uppercase tracking-wider text-blue-100\\\x22\x3eAplikasi Simulasi TKA \\u2022 Kab. Donggala\x3c\\\/div\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv class\x3d\\\x22flex items-center gap-2 sm:gap-3 flex-wrap\\\x22\x3e\\n        \x3cspan id\x3d\\\x22api-status-badge\\\x22 class\x3d\\\x22text-\x5b11px\x5d px-2.5 py-1 rounded-full bg-white\/15 text-blue-50 border border-white\/25 font-semibold\\\x22\x3eMenghubungkan...\x3c\\\/span\x3e\\n        \x3cdiv id\x3d\\\x22user-info\\\x22 class\x3d\\\x22hidden items-center gap-2 text-xs sm:text-sm\\\x22\x3e\\n          \x3cspan id\x3d\\\x22display-name\\\x22 class\x3d\\\x22font-semibold bg-white\/15 px-3 py-1 rounded-full\\\x22\x3e\x3c\\\/span\x3e\\n          \x3cbutton onclick\x3d\\\x22logout()\\\x22 class\x3d\\\x22bg-white text-\x5b#1f4f85\x5d hover:bg-blue-50 font-bold px-3 py-1 rounded-full text-xs\\\x22\x3eKeluar\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/div\x3e\\n  \x3c\\\/header\x3e\\n\\n  \\n  \x3cmain class\x3d\\\x22flex-grow max-w-5xl w-full mx-auto px-4 py-10 sm:py-12\\\x22\x3e\\n\\n    \\n    \x3csection id\x3d\\\x22portal-view\\\x22 class\x3d\\\x22max-w-xl mx-auto pt-8\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22tka-card rounded-xl px-6 sm:px-10 pt-4 pb-8 border border-slate-200\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22cap-badge\\\x22 aria-hidden\x3d\\\x22true\\\x22\x3e\\n          \x3csvg class\x3d\\\x22w-9 h-9 text-white\\\x22 fill\x3d\\\x22currentColor\\\x22 viewBox\x3d\\\x220 0 24 24\\\x22\x3e\\n            \x3cpath d\x3d\\\x22M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.47L5.6 13 4 13.87V17c0 2.21 3.58 4 8 4s8-1.79 8-4v-3.13l-1.6-.87-6.4 3.47z\\\x22\/\x3e\\n          \x3c\\\/svg\x3e\\n        \x3c\\\/div\x3e\\n\\n        \x3cdiv class\x3d\\\x22text-center mb-6\\\x22\x3e\\n          \x3ch2 class\x3d\\\x22text-2xl font-bold text-slate-800\\\x22\x3eSimulasi TKA\x3c\\\/h2\x3e\\n          \x3cp class\x3d\\\x22text-sm text-slate-500 mt-1\\\x22\x3ePilih jenjang dan mata pelajaran untuk memulai simulasi SMPN 2 Banawa\x3c\\\/p\x3e\\n        \x3c\\\/div\x3e\\n\\n        \x3cdiv class\x3d\\\x22space-y-4\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1.5\\\x22\x3eJenjang Pendidikan:\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22text\\\x22 readonly value\x3d\\\x22SMP\/MTs\/Sederajat \\u2014 SMPN 2 Banawa\\\x22 class\x3d\\\x22w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-sm font-medium text-slate-700\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1.5\\\x22\x3eJenis Mata Pelajaran:\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22text\\\x22 readonly value\x3d\\\x22Mata Pelajaran Wajib\\\x22 class\x3d\\\x22w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-sm font-medium text-slate-700\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1.5\\\x22\x3eMata Pelajaran:\x3c\\\/label\x3e\\n            \x3cselect id\x3d\\\x22portal-mapel-select\\\x22 class\x3d\\\x22w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-\x5b#2c629e\x5d\\\x22\x3e\\n              \x3coption value\x3d\\\x22\\\x22\x3ePilih mata pelajaran...\x3c\\\/option\x3e\\n              \x3coption value\x3d\\\x22LITERASI\\\x22\x3eLiterasi Membaca (Bahasa Indonesia)\x3c\\\/option\x3e\\n              \x3coption value\x3d\\\x22NUMERASI\\\x22\x3eNumerasi (Matematika)\x3c\\\/option\x3e\\n            \x3c\\\/select\x3e\\n          \x3c\\\/div\x3e\\n\\n          \x3cdiv class\x3d\\\x22pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3\\\x22\x3e\\n            \x3cbutton onclick\x3d\\\x22goToLogin(\x27siswa\x27)\\\x22 class\x3d\\\x22w-full bg-\x5b#2c629e\x5d hover:bg-\x5b#1f4f85\x5d text-white font-bold py-2.5 rounded-lg text-sm transition\\\x22\x3e\\n              Masuk Simulasi Siswa\\n            \x3c\\\/button\x3e\\n            \x3cbutton onclick\x3d\\\x22goToLogin(\x27guru\x27)\\\x22 class\x3d\\\x22w-full bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 font-bold py-2.5 rounded-lg text-sm transition\\\x22\x3e\\n              Login Guru \/ Monitoring\\n            \x3c\\\/button\x3e\\n          \x3c\\\/div\x3e\\n        \x3c\\\/div\x3e\\n\\n        \x3cdiv class\x3d\\\x22mt-6 pt-4 border-t border-slate-100 text-center text-\x5b11px\x5d text-slate-400\\\x22\x3e\\n          Copyright \x26copy; 2026 SMPN 2 Banawa. Diadaptasi untuk Simulasi TKA.\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \\n    \x3csection id\x3d\\\x22login-view\\\x22 class\x3d\\\x22hidden max-w-md mx-auto pt-8\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22tka-card rounded-xl p-6 sm:p-8 border border-slate-200\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22flex border-b border-slate-200 mb-6 pb-2\\\x22\x3e\\n          \x3cbutton onclick\x3d\\\x22switchLoginTab(\x27siswa\x27)\\\x22 id\x3d\\\x22tab-btn-siswa\\\x22 class\x3d\\\x22flex-1 pb-2 text-sm font-bold border-b-2 border-\x5b#2c629e\x5d text-\x5b#2c629e\x5d\\\x22\x3eLogin Siswa\x3c\\\/button\x3e\\n          \x3cbutton onclick\x3d\\\x22switchLoginTab(\x27guru\x27)\\\x22 id\x3d\\\x22tab-btn-guru\\\x22 class\x3d\\\x22flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500\\\x22\x3eLogin Guru\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n\\n        \x3cform id\x3d\\\x22login-form-siswa\\\x22 onsubmit\x3d\\\x22handleLoginSiswa(event)\\\x22 class\x3d\\\x22space-y-4\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1\\\x22\x3eNISN\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22text\\\x22 id\x3d\\\x22nisn\\\x22 required class\x3d\\\x22w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium\\\x22 placeholder\x3d\\\x22Contoh: 0081234567\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1\\\x22\x3eToken Ujian\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22text\\\x22 id\x3d\\\x22token\\\x22 required class\x3d\\\x22w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium\\\x22 placeholder\x3d\\\x22Masukkan token ujian\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n          \x3cdiv id\x3d\\\x22login-error-siswa\\\x22 class\x3d\\\x22hidden text-xs text-red-700 bg-red-50 p-3 rounded-lg border border-red-200 font-semibold\\\x22\x3e\x3c\\\/div\x3e\\n          \x3cbutton type\x3d\\\x22submit\\\x22 class\x3d\\\x22w-full bg-\x5b#2c629e\x5d hover:bg-\x5b#1f4f85\x5d text-white font-bold py-2.5 rounded-lg text-sm\\\x22\x3eMasuk Simulasi\x3c\\\/button\x3e\\n        \x3c\\\/form\x3e\\n\\n        \x3cform id\x3d\\\x22login-form-guru\\\x22 onsubmit\x3d\\\x22handleLoginGuru(event)\\\x22 class\x3d\\\x22hidden space-y-4\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1\\\x22\x3eUsername \/ NIP\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22text\\\x22 id\x3d\\\x22guru-id\\\x22 required class\x3d\\\x22w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium\\\x22 placeholder\x3d\\\x22Contoh: GURU2026\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n          \x3cdiv\x3e\\n            \x3clabel class\x3d\\\x22block text-xs font-bold text-slate-700 mb-1\\\x22\x3eToken \/ Password\x3c\\\/label\x3e\\n            \x3cinput type\x3d\\\x22password\\\x22 id\x3d\\\x22guru-pass\\\x22 required class\x3d\\\x22w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium\\\x22 placeholder\x3d\\\x22Masukkan password\\\x22 \/\x3e\\n          \x3c\\\/div\x3e\\n          \x3cdiv id\x3d\\\x22login-error-guru\\\x22 class\x3d\\\x22hidden text-xs text-red-700 bg-red-50 p-3 rounded-lg border border-red-200 font-semibold\\\x22\x3e\x3c\\\/div\x3e\\n          \x3cbutton type\x3d\\\x22submit\\\x22 class\x3d\\\x22w-full bg-indigo-700 hover:bg-indigo-800 text-white font-bold py-2.5 rounded-lg text-sm\\\x22\x3eMasuk Dashboard Guru\x3c\\\/button\x3e\\n        \x3c\\\/form\x3e\\n\\n        \x3cbutton onclick\x3d\\\x22showView(\x27portal-view\x27)\\\x22 class\x3d\\\x22mt-4 w-full text-xs font-bold text-slate-500 hover:text-slate-800\\\x22\x3e← Kembali ke Pemilihan Simulasi\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \\n    \x3csection id\x3d\\\x22dashboard-view\\\x22 class\x3d\\\x22hidden space-y-5\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22tka-card rounded-xl p-6 border border-slate-200 flex flex-wrap justify-between items-center gap-4\\\x22\x3e\\n        \x3cdiv\x3e\\n          \x3ch3 class\x3d\\\x22text-xl font-bold text-slate-800\\\x22\x3eDashboard Siswa \\u2014 SMPN 2 Banawa\x3c\\\/h3\x3e\\n          \x3cp class\x3d\\\x22text-sm text-slate-500\\\x22\x3eMapel terpilih: \x3cstrong id\x3d\\\x22selected-mapel-label\\\x22 class\x3d\\\x22text-\x5b#2c629e\x5d\\\x22\x3eSemua Mapel\x3c\\\/strong\x3e\x3c\\\/p\x3e\\n        \x3c\\\/div\x3e\\n        \x3cbutton onclick\x3d\\\x22showView(\x27portal-view\x27)\\\x22 class\x3d\\\x22bg-slate-100 hover:bg-slate-200 text-slate-800 px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eGanti Mapel\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv class\x3d\\\x22grid grid-cols-1 md:grid-cols-3 gap-4\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3ch4 class\x3d\\\x22font-bold text-\x5b#2c629e\x5d mb-1\\\x22\x3eMateri \x26 Modul\x3c\\\/h4\x3e\\n            \x3cp class\x3d\\\x22text-xs text-slate-500 mb-4\\\x22\x3eBahan ajar sesuai tingkat kelas.\x3c\\\/p\x3e\\n          \x3c\\\/div\x3e\\n          \x3cbutton onclick\x3d\\\x22openMateri()\\\x22 class\x3d\\\x22bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold py-2 rounded-lg text-xs\\\x22\x3eBuka Materi\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n        \x3cdiv class\x3d\\\x22tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3ch4 class\x3d\\\x22font-bold text-\x5b#2c629e\x5d mb-1\\\x22\x3eLKPD Siswa\x3c\\\/h4\x3e\\n            \x3cp class\x3d\\\x22text-xs text-slate-500 mb-4\\\x22\x3eLembar kerja per mata pelajaran.\x3c\\\/p\x3e\\n          \x3c\\\/div\x3e\\n          \x3cbutton onclick\x3d\\\x22openLKPD()\\\x22 class\x3d\\\x22bg-\x5b#2c629e\x5d hover:bg-\x5b#1f4f85\x5d text-white font-bold py-2 rounded-lg text-xs\\\x22\x3eBuka LKPD\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n        \x3cdiv class\x3d\\\x22tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between\\\x22\x3e\\n          \x3cdiv\x3e\\n            \x3ch4 class\x3d\\\x22font-bold text-emerald-700 mb-1\\\x22\x3eMulai Simulasi CBT\x3c\\\/h4\x3e\\n            \x3cp class\x3d\\\x22text-xs text-slate-500 mb-4\\\x22\x3eTimer otomatis 120 menit.\x3c\\\/p\x3e\\n          \x3c\\\/div\x3e\\n          \x3cbutton onclick\x3d\\\x22openCBTSelect()\\\x22 class\x3d\\\x22bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-2 rounded-lg text-xs\\\x22\x3eMulai Ujian\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv id\x3d\\\x22quick-certificate-box\\\x22 class\x3d\\\x22hidden tka-card rounded-xl p-4 border-2 border-emerald-500 flex flex-wrap justify-between items-center gap-3\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22text-sm\\\x22\x3e\\n          \x3cstrong class\x3d\\\x22text-emerald-700\\\x22\x3eSertifikat Tersedia:\x3c\\\/strong\x3e\\n          \x3cspan id\x3d\\\x22cert-box-name\\\x22\x3e\x3c\\\/span\x3e \\u2022 \x3cspan id\x3d\\\x22cert-box-mapel\\\x22\x3e\x3c\\\/span\x3e \\u2022 Nilai \x3cstrong id\x3d\\\x22cert-box-score\\\x22\x3e\x3c\\\/strong\x3e\\n        \x3c\\\/div\x3e\\n        \x3cbutton onclick\x3d\\\x22openCertificateModal(lastFinishedExamResult)\\\x22 class\x3d\\\x22bg-emerald-700 text-white px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eCetak Sertifikat\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \\n    \x3csection id\x3d\\\x22guru-dashboard-view\\\x22 class\x3d\\\x22hidden space-y-5\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22tka-card rounded-xl p-6 border border-slate-200 flex flex-wrap justify-between items-center gap-4\\\x22\x3e\\n        \x3cdiv\x3e\\n          \x3ch3 class\x3d\\\x22text-xl font-bold text-slate-800\\\x22\x3eDashboard Monitoring Guru \\u2014 SMPN 2 Banawa\x3c\\\/h3\x3e\\n          \x3cp class\x3d\\\x22text-sm text-slate-500\\\x22\x3eLog aktivitas dan rekap nilai CBT tersinkronisasi ke Google Sheets.\x3c\\\/p\x3e\\n        \x3c\\\/div\x3e\\n        \x3cbutton onclick\x3d\\\x22refreshTeacherData()\\\x22 class\x3d\\\x22bg-\x5b#2c629e\x5d text-white px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3ePerbarui Data\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv class\x3d\\\x22flex gap-2\\\x22\x3e\\n        \x3cbutton onclick\x3d\\\x22switchTeacherTab(\x27log\x27)\\\x22 id\x3d\\\x22tab-guru-log\\\x22 class\x3d\\\x22px-4 py-2 rounded-lg text-xs font-bold bg-\x5b#2c629e\x5d text-white\\\x22\x3eLog Aktivitas\x3c\\\/button\x3e\\n        \x3cbutton onclick\x3d\\\x22switchTeacherTab(\x27nilai\x27)\\\x22 id\x3d\\\x22tab-guru-nilai\\\x22 class\x3d\\\x22px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800\\\x22\x3eRekap Nilai\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv id\x3d\\\x22panel-guru-log\\\x22 class\x3d\\\x22tka-card rounded-xl p-6 border border-slate-200 space-y-3\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22flex justify-between items-center gap-3 flex-wrap\\\x22\x3e\\n          \x3ch4 class\x3d\\\x22font-bold text-sm\\\x22\x3eLog Aktivitas Siswa\x3c\\\/h4\x3e\\n          \x3cselect id\x3d\\\x22filter-mapel-log\\\x22 onchange\x3d\\\x22renderTeacherLog()\\\x22 class\x3d\\\x22px-3 py-1.5 border rounded-lg text-xs font-bold\\\x22\x3e\\n            \x3coption value\x3d\\\x22Semua\\\x22\x3eSemua Mapel\x3c\\\/option\x3e\\n          \x3c\\\/select\x3e\\n        \x3c\\\/div\x3e\\n        \x3cdiv class\x3d\\\x22overflow-x-auto\\\x22\x3e\\n          \x3ctable class\x3d\\\x22w-full text-left text-xs border-collapse\\\x22\x3e\\n            \x3cthead\x3e\x3ctr class\x3d\\\x22bg-slate-100 border-b\\\x22\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eNISN\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eNama\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eKelas\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eMapel\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eAktivitas\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eWaktu\x3c\\\/th\x3e\x3c\\\/tr\x3e\x3c\\\/thead\x3e\\n            \x3ctbody id\x3d\\\x22table-log-siswa\\\x22 class\x3d\\\x22divide-y\\\x22\x3e\x3c\\\/tbody\x3e\\n          \x3c\\\/table\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n\\n      \x3cdiv id\x3d\\\x22panel-guru-nilai\\\x22 class\x3d\\\x22hidden tka-card rounded-xl p-6 border border-slate-200 space-y-3\\\x22\x3e\\n        \x3cdiv class\x3d\\\x22flex justify-between items-center gap-3 flex-wrap\\\x22\x3e\\n          \x3ch4 class\x3d\\\x22font-bold text-sm\\\x22\x3eRekap Nilai CBT\x3c\\\/h4\x3e\\n          \x3cselect id\x3d\\\x22filter-mapel-nilai\\\x22 onchange\x3d\\\x22renderTeacherNilai()\\\x22 class\x3d\\\x22px-3 py-1.5 border rounded-lg text-xs font-bold\\\x22\x3e\\n            \x3coption value\x3d\\\x22Semua\\\x22\x3eSemua Mapel\x3c\\\/option\x3e\\n          \x3c\\\/select\x3e\\n        \x3c\\\/div\x3e\\n        \x3cdiv class\x3d\\\x22overflow-x-auto\\\x22\x3e\\n          \x3ctable class\x3d\\\x22w-full text-left text-xs border-collapse\\\x22\x3e\\n            \x3cthead\x3e\x3ctr class\x3d\\\x22bg-slate-100 border-b\\\x22\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eNISN\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eNama\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eKelas\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eMapel\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eNilai\x3c\\\/th\x3e\x3cth class\x3d\\\x22p-2.5\\\x22\x3eAksi\x3c\\\/th\x3e\x3c\\\/tr\x3e\x3c\\\/thead\x3e\\n            \x3ctbody id\x3d\\\x22table-rekap-nilai\\\x22 class\x3d\\\x22divide-y\\\x22\x3e\x3c\\\/tbody\x3e\\n          \x3c\\\/table\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \\n    \x3csection id\x3d\\\x22materi-view\\\x22 class\x3d\\\x22hidden tka-card rounded-xl p-6 border border-slate-200 space-y-4\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22flex justify-between items-center border-b pb-3\\\x22\x3e\\n        \x3ch3 class\x3d\\\x22font-bold text-lg\\\x22\x3eMateri \x26 Modul\x3c\\\/h3\x3e\\n        \x3cbutton onclick\x3d\\\x22backToDashboard()\\\x22 class\x3d\\\x22bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eKembali\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n      \x3cdiv id\x3d\\\x22materi-container\\\x22 class\x3d\\\x22grid grid-cols-1 md:grid-cols-2 gap-4\\\x22\x3e\x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \x3csection id\x3d\\\x22lkpd-view\\\x22 class\x3d\\\x22hidden tka-card rounded-xl p-6 border border-slate-200 space-y-4\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22flex justify-between items-center border-b pb-3\\\x22\x3e\\n        \x3ch3 class\x3d\\\x22font-bold text-lg\\\x22\x3eLKPD Siswa\x3c\\\/h3\x3e\\n        \x3cbutton onclick\x3d\\\x22backToDashboard()\\\x22 class\x3d\\\x22bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eKembali\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n      \x3cdiv id\x3d\\\x22lkpd-container\\\x22 class\x3d\\\x22grid grid-cols-1 md:grid-cols-2 gap-4\\\x22\x3e\x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n\\n    \x3csection id\x3d\\\x22cbt-select-view\\\x22 class\x3d\\\x22hidden max-w-md mx-auto tka-card rounded-xl p-6 border border-slate-200 space-y-4\\\x22\x3e\\n      \x3ch3 class\x3d\\\x22font-bold text-lg text-center\\\x22\x3ePilih Mata Pelajaran CBT\x3c\\\/h3\x3e\\n      \x3cp id\x3d\\\x22cbt-select-info\\\x22 class\x3d\\\x22text-xs text-center text-slate-500\\\x22\x3eMemeriksa soal...\x3c\\\/p\x3e\\n      \x3cdiv id\x3d\\\x22cbt-mapel-container\\\x22 class\x3d\\\x22space-y-2.5\\\x22\x3e\x3c\\\/div\x3e\\n      \x3cbutton onclick\x3d\\\x22backToDashboard()\\\x22 class\x3d\\\x22w-full bg-slate-100 py-2.5 rounded-lg text-xs font-bold\\\x22\x3eKembali\x3c\\\/button\x3e\\n    \x3c\\\/section\x3e\\n\\n    \x3csection id\x3d\\\x22cbt-view\\\x22 class\x3d\\\x22hidden tka-card rounded-xl p-6 border border-slate-200 space-y-5\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22flex flex-wrap justify-between items-center gap-3 border-b pb-3\\\x22\x3e\\n        \x3cdiv\x3e\\n          \x3ch3 id\x3d\\\x22cbt-title-header\\\x22 class\x3d\\\x22font-bold text-lg\\\x22\x3eSimulasi CBT\x3c\\\/h3\x3e\\n          \x3cp id\x3d\\\x22cbt-level-info\\\x22 class\x3d\\\x22text-xs text-slate-500\\\x22\x3e\x3c\\\/p\x3e\\n        \x3c\\\/div\x3e\\n        \x3cdiv id\x3d\\\x22timer\\\x22 class\x3d\\\x22bg-amber-100 text-amber-900 font-bold px-4 py-2 rounded-lg text-xs border border-amber-300\\\x22\x3e120:00\x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n      \x3cdiv id\x3d\\\x22question-container\\\x22\x3e\x3c\\\/div\x3e\\n      \x3cdiv class\x3d\\\x22flex justify-between items-center pt-4 border-t\\\x22\x3e\\n        \x3cbutton onclick\x3d\\\x22prevQuestion()\\\x22 id\x3d\\\x22btn-prev\\\x22 class\x3d\\\x22bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eSebelumnya\x3c\\\/button\x3e\\n        \x3cspan id\x3d\\\x22question-counter\\\x22 class\x3d\\\x22text-xs font-bold\\\x22\x3e1 \/ 1\x3c\\\/span\x3e\\n        \x3cdiv class\x3d\\\x22flex gap-2\\\x22\x3e\\n          \x3cbutton onclick\x3d\\\x22nextQuestion()\\\x22 id\x3d\\\x22btn-next\\\x22 class\x3d\\\x22bg-\x5b#2c629e\x5d text-white px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eBerikutnya\x3c\\\/button\x3e\\n          \x3cbutton onclick\x3d\\\x22submitCBT()\\\x22 id\x3d\\\x22btn-submit\\\x22 class\x3d\\\x22hidden bg-emerald-700 text-white px-5 py-2 rounded-lg text-xs font-bold\\\x22\x3eKumpulkan\x3c\\\/button\x3e\\n        \x3c\\\/div\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/section\x3e\\n  \x3c\\\/main\x3e\\n\\n  \\n  \x3cdiv id\x3d\\\x22certificate-modal\\\x22 class\x3d\\\x22hidden fixed inset-0 bg-black\/60 z-50 flex items-center justify-center p-4\\\x22\x3e\\n    \x3cdiv id\x3d\\\x22certificate-card\\\x22 class\x3d\\\x22bg-white w-full max-w-3xl rounded-xl p-8 border-4 border-\x5b#1f4f85\x5d space-y-5 text-center\\\x22\x3e\\n      \x3cdiv class\x3d\\\x22border-b-2 border-\x5b#1f4f85\x5d pb-3\\\x22\x3e\\n        \x3ch2 class\x3d\\\x22text-2xl font-extrabold text-\x5b#1f4f85\x5d\\\x22\x3eSERTIFIKAT SIMULASI TKA\x3c\\\/h2\x3e\\n        \x3cp class\x3d\\\x22text-xs font-bold text-slate-500\\\x22\x3eSMPN 2 BANAWA \\u2022 KABUPATEN DONGGALA \\u2022 TAHUN 2026\x3c\\\/p\x3e\\n      \x3c\\\/div\x3e\\n      \x3cdiv class\x3d\\\x22space-y-1.5 py-3\\\x22\x3e\\n        \x3cp class\x3d\\\x22text-xs text-slate-500\\\x22\x3eDiberikan kepada:\x3c\\\/p\x3e\\n        \x3ch3 id\x3d\\\x22cert-name\\\x22 class\x3d\\\x22text-3xl font-extrabold text-slate-900\\\x22\x3e\x3c\\\/h3\x3e\\n        \x3cp class\x3d\\\x22text-xs font-semibold text-slate-600\\\x22\x3eNISN: \x3cspan id\x3d\\\x22cert-nisn\\\x22\x3e\x3c\\\/span\x3e \\u2022 Kelas: \x3cspan id\x3d\\\x22cert-kelas\\\x22\x3e\x3c\\\/span\x3e\x3c\\\/p\x3e\\n        \x3cp class\x3d\\\x22text-sm pt-2\\\x22\x3eMata Pelajaran: \x3cstrong id\x3d\\\x22cert-mapel\\\x22\x3e\x3c\\\/strong\x3e\x3c\\\/p\x3e\\n        \x3cp id\x3d\\\x22cert-score\\\x22 class\x3d\\\x22text-4xl font-extrabold text-emerald-700\\\x22\x3e\x3c\\\/p\x3e\\n      \x3c\\\/div\x3e\\n      \x3cdiv class\x3d\\\x22flex justify-end gap-2 no-print pt-3 border-t\\\x22\x3e\\n        \x3cbutton onclick\x3d\\\x22window.print()\\\x22 class\x3d\\\x22bg-\x5b#2c629e\x5d text-white px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eCetak \/ PDF\x3c\\\/button\x3e\\n        \x3cbutton onclick\x3d\\\x22closeCertificateModal()\\\x22 class\x3d\\\x22bg-slate-200 px-4 py-2 rounded-lg text-xs font-bold\\\x22\x3eTutup\x3c\\\/button\x3e\\n      \x3c\\\/div\x3e\\n    \x3c\\\/div\x3e\\n  \x3c\\\/div\x3e\\n\\n  \x3cscript\x3e\\n    const EXTERNAL_SCRIPT_URL \x3d \x27https:\/\/script.google.com\/macros\/s\/AYwcFuoAI_2iTAkQGADWG8tYLRwR8X5vf1I2_qX7DvEHcKaJWQdQFlCx3uBWlTCvV0pG1a7SBAZSaleBI921pHI2SGoaN\/exec\x27;\\n    const HAS_GAS_BRIDGE \x3d !!(window.google \x26\x26 google.script \x26\x26 google.script.run);\\n\\n    let currentUser \x3d null, currentRole \x3d null, preferredMapel \x3d \x27\x27;\\n    let allQuestions \x3d \x5b\x5d, activeQuestions \x3d \x5b\x5d, currentQuestionIdx \x3d 0, userAnswers \x3d \x7b\x7d;\\n    let activeMapel \x3d \x27\x27, timerInterval \x3d null, remainingSeconds \x3d 120 * 60;\\n    let teacherLogs \x3d \x5b\x5d, teacherScores \x3d \x5b\x5d, lastFinishedExamResult \x3d null;\\n\\n    const VIEWS \x3d \x5b\x27portal-view\x27,\x27login-view\x27,\x27dashboard-view\x27,\x27guru-dashboard-view\x27,\x27materi-view\x27,\x27lkpd-view\x27,\x27cbt-select-view\x27,\x27cbt-view\x27\x5d;\\n    function showView(id) \x7b\\n      VIEWS.forEach(v \x3d\x3e document.getElementById(v).classList.add(\x27hidden\x27));\\n      document.getElementById(id).classList.remove(\x27hidden\x27);\\n    \x7d\\n\\n    function goToLogin(role) \x7b\\n      preferredMapel \x3d document.getElementById(\x27portal-mapel-select\x27).value || \x27\x27;\\n      showView(\x27login-view\x27);\\n      switchLoginTab(role);\\n    \x7d\\n\\n    function switchLoginTab(tab) \x7b\\n      const isSiswa \x3d tab \x3d\x3d\x3d \x27siswa\x27;\\n      document.getElementById(\x27login-form-siswa\x27).classList.toggle(\x27hidden\x27, !isSiswa);\\n      document.getElementById(\x27login-form-guru\x27).classList.toggle(\x27hidden\x27, isSiswa);\\n      document.getElementById(\x27tab-btn-siswa\x27).className \x3d isSiswa ? \x27flex-1 pb-2 text-sm font-bold border-b-2 border-\x5b#2c629e\x5d text-\x5b#2c629e\x5d\x27 : \x27flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500\x27;\\n      document.getElementById(\x27tab-btn-guru\x27).className \x3d !isSiswa ? \x27flex-1 pb-2 text-sm font-bold border-b-2 border-\x5b#2c629e\x5d text-\x5b#2c629e\x5d\x27 : \x27flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500\x27;\\n    \x7d\\n\\n    function runGas(fnName, ...args) \x7b\\n      return new Promise((resolve, reject) \x3d\x3e \x7b\\n        google.script.run.withSuccessHandler(resolve).withFailureHandler(e \x3d\x3e reject(new Error(e.message || e)))\x5bfnName\x5d(...args);\\n      \x7d);\\n    \x7d\\n\\n    function jsonpRequest(params \x3d \x7b\x7d, timeoutMs \x3d 12000) \x7b\\n      return new Promise((resolve, reject) \x3d\x3e \x7b\\n        const cb \x3d \x27tka_cb_\x27 + Date.now() + \x27_\x27 + Math.floor(Math.random() * 1e6);\\n        const q \x3d new URLSearchParams(\x7b ...params, callback: cb \x7d).toString();\\n        const s \x3d document.createElement(\x27script\x27);\\n        const t \x3d setTimeout(() \x3d\x3e \x7b cleanup(); reject(new Error(\x27Timeout\x27)); \x7d, timeoutMs);\\n        function cleanup() \x7b clearTimeout(t); s.remove(); delete window\x5bcb\x5d; \x7d\\n        window\x5bcb\x5d \x3d d \x3d\x3e \x7b cleanup(); resolve(d); \x7d;\\n        s.onerror \x3d () \x3d\x3e \x7b cleanup(); reject(new Error(\x27Gagal akses API\x27)); \x7d;\\n        s.src \x3d `$\x7bEXTERNAL_SCRIPT_URL\x7d?$\x7bq\x7d`;\\n        document.body.appendChild(s);\\n      \x7d);\\n    \x7d\\n\\n    async function callBackend(action, payload \x3d \x7b\x7d) \x7b\\n      if (HAS_GAS_BRIDGE) \x7b\\n        if (action \x3d\x3d\x3d \x27ping\x27) return \x7b status: \x27success\x27 \x7d;\\n        if (action \x3d\x3d\x3d \x27login\x27) return runGas(\x27apiLoginSiswa\x27, payload.nisn, payload.token);\\n        if (action \x3d\x3d\x3d \x27loginGuru\x27) return runGas(\x27apiLoginGuru\x27, payload.username, payload.token);\\n        if (action \x3d\x3d\x3d \x27soal\x27) return runGas(\x27apiGetSheetData\x27, \x27Soal\x27);\\n        if (action \x3d\x3d\x3d \x27materi\x27) return runGas(\x27apiGetSheetData\x27, \x27Materi\x27);\\n        if (action \x3d\x3d\x3d \x27lkpd\x27) return runGas(\x27apiGetSheetData\x27, \x27LKPD\x27);\\n        if (action \x3d\x3d\x3d \x27monitoringLog\x27) return runGas(\x27apiGetMonitoringLog\x27);\\n        if (action \x3d\x3d\x3d \x27monitoringNilai\x27) return runGas(\x27apiGetMonitoringNilai\x27);\\n        if (action \x3d\x3d\x3d \x27submitScore\x27) return runGas(\x27apiSubmitScore\x27, payload);\\n        if (action \x3d\x3d\x3d \x27logAktivitas\x27) return runGas(\x27apiLogAktivitas\x27, payload);\\n      \x7d\\n      return jsonpRequest(\x7b action, ...payload \x7d);\\n    \x7d\\n\\n    async function checkApiHealth() \x7b\\n      const badge \x3d document.getElementById(\x27api-status-badge\x27);\\n      try \x7b\\n        const res \x3d await callBackend(\x27ping\x27);\\n        if (res \x26\x26 res.status \x3d\x3d\x3d \x27success\x27) \x7b\\n          badge.textContent \x3d HAS_GAS_BRIDGE ? \x27Terhubung (GAS)\x27 : \x27Terhubung (API)\x27;\\n          badge.className \x3d \x27text-\x5b11px\x5d px-2.5 py-1 rounded-full bg-emerald-500\/25 text-emerald-100 border border-emerald-300\/40 font-semibold\x27;\\n          return;\\n        \x7d\\n      \x7d catch (_) \x7b\x7d\\n      badge.textContent \x3d \x27Cek Akses Web App\x27;\\n      badge.className \x3d \x27text-\x5b11px\x5d px-2.5 py-1 rounded-full bg-rose-500\/25 text-rose-100 border border-rose-300\/40 font-semibold\x27;\\n    \x7d\\n\\n    async function handleLoginSiswa(e) \x7b\\n      e.preventDefault();\\n      const err \x3d document.getElementById(\x27login-error-siswa\x27);\\n      err.classList.add(\x27hidden\x27);\\n      const nisn \x3d document.getElementById(\x27nisn\x27).value.trim();\\n      const token \x3d document.getElementById(\x27token\x27).value.trim();\\n      try \x7b\\n        const data \x3d await callBackend(\x27login\x27, \x7b nisn, token \x7d);\\n        if (!data || data.status !\x3d\x3d \x27success\x27) \x7b err.textContent \x3d data?.message || \x27Login gagal\x27; err.classList.remove(\x27hidden\x27); return; \x7d\\n        currentRole \x3d \x27siswa\x27;\\n        currentUser \x3d \x7b ...data.user, nisn \x7d;\\n        document.getElementById(\x27display-name\x27).textContent \x3d `$\x7bcurrentUser.name\x7d ($\x7bcurrentUser.kelas\x7d)`;\\n        document.getElementById(\x27selected-mapel-label\x27).textContent \x3d preferredMapel || \x27Semua Mapel\x27;\\n        document.getElementById(\x27user-info\x27).classList.remove(\x27hidden\x27);\\n        document.getElementById(\x27user-info\x27).classList.add(\x27flex\x27);\\n        showView(\x27dashboard-view\x27);\\n      \x7d catch (ex) \x7b err.textContent \x3d ex.message; err.classList.remove(\x27hidden\x27); \x7d\\n    \x7d\\n\\n    async function handleLoginGuru(e) \x7b\\n      e.preventDefault();\\n      const err \x3d document.getElementById(\x27login-error-guru\x27);\\n      err.classList.add(\x27hidden\x27);\\n      const username \x3d document.getElementById(\x27guru-id\x27).value.trim();\\n      const token \x3d document.getElementById(\x27guru-pass\x27).value.trim();\\n      try \x7b\\n        const data \x3d await callBackend(\x27loginGuru\x27, \x7b username, token \x7d);\\n        if (!data || data.status !\x3d\x3d \x27success\x27) \x7b err.textContent \x3d data?.message || \x27Login gagal\x27; err.classList.remove(\x27hidden\x27); return; \x7d\\n        currentRole \x3d \x27guru\x27;\\n        currentUser \x3d \x7b name: data.name, username \x7d;\\n        document.getElementById(\x27display-name\x27).textContent \x3d `Guru: $\x7bcurrentUser.name\x7d`;\\n        document.getElementById(\x27user-info\x27).classList.remove(\x27hidden\x27);\\n        document.getElementById(\x27user-info\x27).classList.add(\x27flex\x27);\\n        showView(\x27guru-dashboard-view\x27);\\n        await refreshTeacherData();\\n      \x7d catch (ex) \x7b err.textContent \x3d ex.message; err.classList.remove(\x27hidden\x27); \x7d\\n    \x7d\\n\\n    function logout() \x7b\\n      clearInterval(timerInterval);\\n      currentUser \x3d null; currentRole \x3d null;\\n      document.getElementById(\x27user-info\x27).classList.add(\x27hidden\x27);\\n      showView(\x27portal-view\x27);\\n    \x7d\\n\\n    function backToDashboard() \x7b\\n      clearInterval(timerInterval);\\n      showView(currentRole \x3d\x3d\x3d \x27guru\x27 ? \x27guru-dashboard-view\x27 : \x27dashboard-view\x27);\\n    \x7d\\n\\n    async function openMateri() \x7b\\n      showView(\x27materi-view\x27);\\n      const res \x3d await callBackend(\x27materi\x27);\\n      const rows \x3d res?.status \x3d\x3d\x3d \x27success\x27 ? (res.data || \x5b\x5d).slice(1) : \x5b\x5d;\\n      document.getElementById(\x27materi-container\x27).innerHTML \x3d rows.map(r \x3d\x3e `\\n        \x3cdiv class\x3d\\\x22p-4 border rounded-lg space-y-1.5\\\x22\x3e\\n          \x3cspan class\x3d\\\x22text-\x5b11px\x5d font-bold px-2 py-0.5 bg-blue-100 text-blue-800 rounded\\\x22\x3e$\x7br\x5b1\x5d||\x27\x27\x7d \\u2022 $\x7br\x5b2\x5d||\x27\x27\x7d\x3c\\\/span\x3e\\n          \x3ch4 class\x3d\\\x22font-bold text-sm\\\x22\x3e$\x7br\x5b3\x5d||\x27Materi\x27\x7d\x3c\\\/h4\x3e\\n          \x3cp class\x3d\\\x22text-xs text-slate-600\\\x22\x3e$\x7br\x5b4\x5d||\x27\x27\x7d\x3c\\\/p\x3e\\n          $\x7br\x5b5\x5d ? `\x3ca href\x3d\\\x22$\x7br\x5b5\x5d\x7d\\\x22 target\x3d\\\x22_blank\\\x22 class\x3d\\\x22text-xs font-bold text-\x5b#2c629e\x5d underline\\\x22\x3eBuka Materi\x3c\\\/a\x3e` : \x27\x27\x7d\\n        \x3c\\\/div\x3e\\n      `).join(\x27\x27) || \x27\x3cp class\x3d\\\x22text-sm text-slate-500\\\x22\x3eBelum ada materi.\x3c\\\/p\x3e\x27;\\n    \x7d\\n\\n    async function openLKPD() \x7b\\n      showView(\x27lkpd-view\x27);\\n      const res \x3d await callBackend(\x27lkpd\x27);\\n      const rows \x3d res?.status \x3d\x3d\x3d \x27success\x27 ? (res.data || \x5b\x5d).slice(1) : \x5b\x5d;\\n      document.getElementById(\x27lkpd-container\x27).innerHTML \x3d rows.map(r \x3d\x3e `\\n        \x3cdiv class\x3d\\\x22p-4 border rounded-lg space-y-1.5\\\x22\x3e\\n          \x3cspan class\x3d\\\x22text-\x5b11px\x5d font-bold px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded\\\x22\x3e$\x7br\x5b1\x5d||\x27\x27\x7d \\u2022 $\x7br\x5b2\x5d||\x27\x27\x7d\x3c\\\/span\x3e\\n          \x3ch4 class\x3d\\\x22font-bold text-sm\\\x22\x3e$\x7br\x5b3\x5d||\x27LKPD\x27\x7d\x3c\\\/h4\x3e\\n          \x3cp class\x3d\\\x22text-xs text-slate-600\\\x22\x3e$\x7br\x5b4\x5d||\x27\x27\x7d\x3c\\\/p\x3e\\n          $\x7br\x5b5\x5d ? `\x3ca href\x3d\\\x22$\x7br\x5b5\x5d\x7d\\\x22 target\x3d\\\x22_blank\\\x22 class\x3d\\\x22text-xs font-bold text-emerald-700 underline\\\x22\x3eKerjakan LKPD\x3c\\\/a\x3e` : \x27\x27\x7d\\n        \x3c\\\/div\x3e\\n      `).join(\x27\x27) || \x27\x3cp class\x3d\\\x22text-sm text-slate-500\\\x22\x3eBelum ada LKPD.\x3c\\\/p\x3e\x27;\\n    \x7d\\n\\n    async function openCBTSelect() \x7b\\n      showView(\x27cbt-select-view\x27);\\n      const res \x3d await callBackend(\x27soal\x27);\\n      const rows \x3d res?.status \x3d\x3d\x3d \x27success\x27 ? (res.data || \x5b\x5d).slice(1).filter(r \x3d\x3e !r\x5b1\x5d || String(r\x5b1\x5d).trim() \x3d\x3d\x3d String(currentUser.kelas).trim()) : \x5b\x5d;\\n      allQuestions \x3d rows.map(r \x3d\x3e (\x7b\\n        id: r\x5b0\x5d, kelas: r\x5b1\x5d, mapel: String(r\x5b2\x5d||\x27UMUM\x27).trim().toUpperCase(),\\n        pertanyaan: r\x5b3\x5d, gambar: r\x5b4\x5d, a: r\x5b5\x5d, b: r\x5b6\x5d, c: r\x5b7\x5d, d: r\x5b8\x5d,\\n        kunci: String(r\x5b9\x5d||\x27\x27).trim().toLowerCase()\\n      \x7d));\\n      const mapels \x3d \x5b...new Set(allQuestions.map(q \x3d\x3e q.mapel))\x5d;\\n      document.getElementById(\x27cbt-select-info\x27).textContent \x3d mapels.length ? `Kelas $\x7bcurrentUser.kelas\x7d` : \x27Belum ada soal untuk kelas Anda.\x27;\\n      document.getElementById(\x27cbt-mapel-container\x27).innerHTML \x3d mapels.map(m \x3d\x3e `\\n        \x3cbutton onclick\x3d\\\x22startCBT(\x27$\x7bm\x7d\x27)\\\x22 class\x3d\\\x22w-full $\x7bm \x3d\x3d\x3d preferredMapel ? \x27bg-emerald-700\x27 : \x27bg-\x5b#2c629e\x5d\x27\x7d text-white font-bold py-2.5 rounded-lg text-sm\\\x22\x3e$\x7bm\x7d\x3c\\\/button\x3e\\n      `).join(\x27\x27);\\n    \x7d\\n\\n    function startCBT(mapel) \x7b\\n      activeMapel \x3d mapel;\\n      activeQuestions \x3d allQuestions.filter(q \x3d\x3e q.mapel \x3d\x3d\x3d mapel);\\n      currentQuestionIdx \x3d 0; userAnswers \x3d \x7b\x7d; remainingSeconds \x3d 120 * 60;\\n      document.getElementById(\x27cbt-title-header\x27).textContent \x3d `Simulasi CBT \\u2014 $\x7bmapel\x7d`;\\n      document.getElementById(\x27cbt-level-info\x27).textContent \x3d `$\x7bcurrentUser.name\x7d \\u2022 Kelas $\x7bcurrentUser.kelas\x7d`;\\n      showView(\x27cbt-view\x27);\\n      renderQuestion(); startTimer();\\n      callBackend(\x27logAktivitas\x27, \x7b nisn: currentUser.nisn, nama: currentUser.name, kelas: currentUser.kelas, mapel, aktivitas: `Mulai CBT $\x7bmapel\x7d` \x7d).catch(() \x3d\x3e \x7b\x7d);\\n    \x7d\\n\\n    function startTimer() \x7b\\n      clearInterval(timerInterval);\\n      const el \x3d document.getElementById(\x27timer\x27);\\n      const tick \x3d () \x3d\x3e \x7b\\n        const m \x3d String(Math.floor(remainingSeconds \/ 60)).padStart(2, \x270\x27);\\n        const s \x3d String(remainingSeconds % 60).padStart(2, \x270\x27);\\n        el.textContent \x3d `$\x7bm\x7d:$\x7bs\x7d`;\\n        if (remainingSeconds \x3c\x3d 0) \x7b clearInterval(timerInterval); submitCBT(); \x7d\\n        remainingSeconds--;\\n      \x7d;\\n      tick(); timerInterval \x3d setInterval(tick, 1000);\\n    \x7d\\n\\n    function renderQuestion() \x7b\\n      const q \x3d activeQuestions\x5bcurrentQuestionIdx\x5d;\\n      const opts \x3d \x5b\x5b\x27a\x27, q.a\x5d, \x5b\x27b\x27, q.b\x5d, \x5b\x27c\x27, q.c\x5d, \x5b\x27d\x27, q.d\x5d\x5d;\\n      document.getElementById(\x27question-container\x27).innerHTML \x3d `\\n        \x3cdiv class\x3d\\\x22space-y-4\\\x22\x3e\\n          \x3cp class\x3d\\\x22font-semibold text-sm sm:text-base leading-relaxed\\\x22\x3e$\x7bq.pertanyaan\x7d\x3c\\\/p\x3e\\n          $\x7bq.gambar ? `\x3cimg src\x3d\\\x22$\x7bq.gambar\x7d\\\x22 alt\x3d\\\x22Gambar soal\\\x22 class\x3d\\\x22max-h-60 rounded-lg border object-contain\\\x22 \/\x3e` : \x27\x27\x7d\\n          \x3cdiv class\x3d\\\x22space-y-2\\\x22\x3e\\n            $\x7bopts.map((\x5bk, t\x5d) \x3d\x3e `\\n              \x3clabel class\x3d\\\x22flex items-center gap-3 p-3 border rounded-lg cursor-pointer text-sm $\x7buserAnswers\x5bcurrentQuestionIdx\x5d \x3d\x3d\x3d k ? \x27border-\x5b#2c629e\x5d bg-blue-50 font-bold\x27 : \x27\x27\x7d\\\x22\x3e\\n                \x3cinput type\x3d\\\x22radio\\\x22 name\x3d\\\x22opt\\\x22 value\x3d\\\x22$\x7bk\x7d\\\x22 $\x7buserAnswers\x5bcurrentQuestionIdx\x5d \x3d\x3d\x3d k ? \x27checked\x27 : \x27\x27\x7d onchange\x3d\\\x22selectAnswer(\x27$\x7bk\x7d\x27)\\\x22 \/\x3e\\n                \x3cspan\x3e\x3cstrong class\x3d\\\x22uppercase\\\x22\x3e$\x7bk\x7d.\x3c\\\/strong\x3e $\x7bt\x7d\x3c\\\/span\x3e\\n              \x3c\\\/label\x3e\\n            `).join(\x27\x27)\x7d\\n          \x3c\\\/div\x3e\\n        \x3c\\\/div\x3e\\n      `;\\n      document.getElementById(\x27question-counter\x27).textContent \x3d `$\x7bcurrentQuestionIdx + 1\x7d \/ $\x7bactiveQuestions.length\x7d`;\\n      document.getElementById(\x27btn-prev\x27).disabled \x3d currentQuestionIdx \x3d\x3d\x3d 0;\\n      const last \x3d currentQuestionIdx \x3d\x3d\x3d activeQuestions.length - 1;\\n      document.getElementById(\x27btn-next\x27).classList.toggle(\x27hidden\x27, last);\\n      document.getElementById(\x27btn-submit\x27).classList.toggle(\x27hidden\x27, !last);\\n    \x7d\\n\\n    function selectAnswer(k) \x7b userAnswers\x5bcurrentQuestionIdx\x5d \x3d k; renderQuestion(); \x7d\\n    function prevQuestion() \x7b if (currentQuestionIdx \x3e 0) \x7b currentQuestionIdx--; renderQuestion(); \x7d \x7d\\n    function nextQuestion() \x7b if (currentQuestionIdx \x3c activeQuestions.length - 1) \x7b currentQuestionIdx++; renderQuestion(); \x7d \x7d\\n\\n    async function submitCBT() \x7b\\n      clearInterval(timerInterval);\\n      let benar \x3d 0;\\n      activeQuestions.forEach((q, i) \x3d\x3e \x7b if ((userAnswers\x5bi\x5d || \x27\x27).toLowerCase() \x3d\x3d\x3d q.kunci) benar++; \x7d);\\n      const score \x3d activeQuestions.length ? Math.round((benar \/ activeQuestions.length) * 100) : 0;\\n\\n      await callBackend(\x27submitScore\x27, \x7b nisn: currentUser.nisn, nama: currentUser.name, kelas: currentUser.kelas, mapel: activeMapel, score \x7d);\\n      lastFinishedExamResult \x3d \x7b nama: currentUser.name, nisn: currentUser.nisn, kelas: currentUser.kelas, mapel: activeMapel, score \x7d;\\n\\n      document.getElementById(\x27cert-box-name\x27).textContent \x3d currentUser.name;\\n      document.getElementById(\x27cert-box-mapel\x27).textContent \x3d activeMapel;\\n      document.getElementById(\x27cert-box-score\x27).textContent \x3d score;\\n      document.getElementById(\x27quick-certificate-box\x27).classList.remove(\x27hidden\x27);\\n\\n      alert(`Ujian selesai! Nilai Anda: $\x7bscore\x7d ($\x7bbenar\x7d\/$\x7bactiveQuestions.length\x7d benar)`);\\n      backToDashboard();\\n    \x7d\\n\\n    function switchTeacherTab(tab) \x7b\\n      const isLog \x3d tab \x3d\x3d\x3d \x27log\x27;\\n      document.getElementById(\x27panel-guru-log\x27).classList.toggle(\x27hidden\x27, !isLog);\\n      document.getElementById(\x27panel-guru-nilai\x27).classList.toggle(\x27hidden\x27, isLog);\\n      document.getElementById(\x27tab-guru-log\x27).className \x3d isLog ? \x27px-4 py-2 rounded-lg text-xs font-bold bg-\x5b#2c629e\x5d text-white\x27 : \x27px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800\x27;\\n      document.getElementById(\x27tab-guru-nilai\x27).className \x3d !isLog ? \x27px-4 py-2 rounded-lg text-xs font-bold bg-\x5b#2c629e\x5d text-white\x27 : \x27px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800\x27;\\n    \x7d\\n\\n    async function refreshTeacherData() \x7b\\n      const \x5blogRes, nilaiRes\x5d \x3d await Promise.all(\x5bcallBackend(\x27monitoringLog\x27), callBackend(\x27monitoringNilai\x27)\x5d);\\n      teacherLogs \x3d logRes?.status \x3d\x3d\x3d \x27success\x27 ? (logRes.data || \x5b\x5d).slice(1) : \x5b\x5d;\\n      teacherScores \x3d nilaiRes?.status \x3d\x3d\x3d \x27success\x27 ? (nilaiRes.data || \x5b\x5d).slice(1) : \x5b\x5d;\\n      fillFilter(\x27filter-mapel-log\x27, teacherLogs.map(r \x3d\x3e r\x5b4\x5d));\\n      fillFilter(\x27filter-mapel-nilai\x27, teacherScores.map(r \x3d\x3e r\x5b4\x5d));\\n      renderTeacherLog(); renderTeacherNilai();\\n    \x7d\\n\\n    function fillFilter(id, vals) \x7b\\n      const uniq \x3d \x5b...new Set(vals.map(v \x3d\x3e String(v || \x27\x27).trim()).filter(Boolean))\x5d;\\n      document.getElementById(id).innerHTML \x3d \x27\x3coption value\x3d\\\x22Semua\\\x22\x3eSemua Mapel\x3c\\\/option\x3e\x27 + uniq.map(m \x3d\x3e `\x3coption value\x3d\\\x22$\x7bm\x7d\\\x22\x3e$\x7bm\x7d\x3c\\\/option\x3e`).join(\x27\x27);\\n    \x7d\\n\\n    function renderTeacherLog() \x7b\\n      const f \x3d document.getElementById(\x27filter-mapel-log\x27).value;\\n      const rows \x3d f \x3d\x3d\x3d \x27Semua\x27 ? teacherLogs : teacherLogs.filter(r \x3d\x3e String(r\x5b4\x5d) \x3d\x3d\x3d f);\\n      document.getElementById(\x27table-log-siswa\x27).innerHTML \x3d rows.map(r \x3d\x3e `\\n        \x3ctr\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b1\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b2\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b3\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b4\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b5\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b0\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3c\\\/tr\x3e\\n      `).join(\x27\x27) || \x27\x3ctr\x3e\x3ctd colspan\x3d\\\x226\\\x22 class\x3d\\\x22p-4 text-center text-slate-400\\\x22\x3eBelum ada data.\x3c\\\/td\x3e\x3c\\\/tr\x3e\x27;\\n    \x7d\\n\\n    function renderTeacherNilai() \x7b\\n      const f \x3d document.getElementById(\x27filter-mapel-nilai\x27).value;\\n      const rows \x3d f \x3d\x3d\x3d \x27Semua\x27 ? teacherScores : teacherScores.filter(r \x3d\x3e String(r\x5b4\x5d) \x3d\x3d\x3d f);\\n      document.getElementById(\x27table-rekap-nilai\x27).innerHTML \x3d rows.map(r \x3d\x3e \x7b\\n        const p \x3d encodeURIComponent(JSON.stringify(\x7b nisn: r\x5b1\x5d, nama: r\x5b2\x5d, kelas: r\x5b3\x5d, mapel: r\x5b4\x5d, score: r\x5b5\x5d \x7d));\\n        return `\x3ctr\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b1\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b2\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b3\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e$\x7br\x5b4\x5d||\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5 font-bold text-emerald-700\\\x22\x3e$\x7br\x5b5\x5d??\x27\x27\x7d\x3c\\\/td\x3e\x3ctd class\x3d\\\x22p-2.5\\\x22\x3e\x3cbutton onclick\x3d\\\x22openCertificateModal(JSON.parse(decodeURIComponent(\x27$\x7bp\x7d\x27)))\\\x22 class\x3d\\\x22bg-\x5b#2c629e\x5d text-white px-2.5 py-1 rounded text-\x5b11px\x5d font-bold\\\x22\x3eSertifikat\x3c\\\/button\x3e\x3c\\\/td\x3e\x3c\\\/tr\x3e`;\\n      \x7d).join(\x27\x27) || \x27\x3ctr\x3e\x3ctd colspan\x3d\\\x226\\\x22 class\x3d\\\x22p-4 text-center text-slate-400\\\x22\x3eBelum ada data.\x3c\\\/td\x3e\x3c\\\/tr\x3e\x27;\\n    \x7d\\n\\n    function openCertificateModal(res) \x7b\\n      if (!res) return;\\n      document.getElementById(\x27cert-name\x27).textContent \x3d res.nama || \x27\x27;\\n      document.getElementById(\x27cert-nisn\x27).textContent \x3d res.nisn || \x27\x27;\\n      document.getElementById(\x27cert-kelas\x27).textContent \x3d res.kelas || \x27\x27;\\n      document.getElementById(\x27cert-mapel\x27).textContent \x3d res.mapel || \x27\x27;\\n      document.getElementById(\x27cert-score\x27).textContent \x3d res.score ?? 0;\\n      document.getElementById(\x27certificate-modal\x27).classList.remove(\x27hidden\x27);\\n    \x7d\\n\\n    function closeCertificateModal() \x7b document.getElementById(\x27certificate-modal\x27).classList.add(\x27hidden\x27); \x7d\\n\\n    checkApiHealth();\\n  \x3c\\\/script\x3e\\n\x3c\\\/body\x3e\\n\x3c\\\/html\x3e\\n\x22,\x22ncc\x22:\x22\x7b\\\x22awhs\\\x22:true\x7d\x22\x7d", "AL7g7A-XApfSydjUPuzfMKVyun-V:1798209927715", undefined, true , true  , "true", "https:\/\/n-lfkj34tlgg2obilyjb6afujxuu26z7wd2muc7sq-0lu-script.googleusercontent.com", "https:\/\/drive.google.com\/abuse?id\x3dABCqCDyU7CCuQeiElv2Ke_7Ub3Esbof29pwuixErUQanX2MuCBpFBj0dG98xkJPnAsAPfRoqhc5_R_0293woTw4svpfFoz3_sgBtqlda%3A0\x26docurl\x3dhttps%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbys_7RRT1nTcTf2SQjhyp4NzFR6R-r9xxJ_1PZv1x3sz4IJORrFQF-r5b2e7SJSE-ZA%2Fexec");}
-el.src = 'https:\/\/n-lfkj34tlgg2obilyjb6afujxuu26z7wd2muc7sq-0lu-script.googleusercontent.com\/userCodeAppPanel?createOAuthDialog\x3dtrue';
-}());
-</script>
+<body class="min-h-screen flex flex-col text-slate-800">
+
+  <!-- Top Banner Ala Pusmendik / SMPN 2 Banawa -->
+  <header class="tka-header text-white">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo-Tut-Wuri-Handayani-PNG-Warna.png" alt="Logo Tut Wuri Handayani" class="h-12 w-12 object-contain bg-white/95 rounded-full p-1" />
+        <div>
+          <div class="text-lg sm:text-xl font-extrabold tracking-wide leading-tight">SMPN 2 BANAWA</div>
+          <div class="text-[11px] sm:text-xs uppercase tracking-wider text-blue-100">Aplikasi Simulasi TKA • Kab. Donggala</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3 flex-wrap">
+        <span id="api-status-badge" class="text-[11px] px-2.5 py-1 rounded-full bg-white/15 text-blue-50 border border-white/25 font-semibold">Menghubungkan...</span>
+        <div id="user-info" class="hidden items-center gap-2 text-xs sm:text-sm">
+          <span id="display-name" class="font-semibold bg-white/15 px-3 py-1 rounded-full"></span>
+          <button onclick="logout()" class="bg-white text-[#1f4f85] hover:bg-blue-50 font-bold px-3 py-1 rounded-full text-xs">Keluar</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-5xl w-full mx-auto px-4 py-10 sm:py-12">
+
+    <!-- 1. PORTAL SIMULASI (MIRIP TAMPILAN GAMBAR) -->
+    <section id="portal-view" class="max-w-xl mx-auto pt-8">
+      <div class="tka-card rounded-xl px-6 sm:px-10 pt-4 pb-8 border border-slate-200">
+        <div class="cap-badge" aria-hidden="true">
+          <svg class="w-9 h-9 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zm0 13.47L5.6 13 4 13.87V17c0 2.21 3.58 4 8 4s8-1.79 8-4v-3.13l-1.6-.87-6.4 3.47z"/>
+          </svg>
+        </div>
+
+        <div class="text-center mb-6">
+          <h2 class="text-2xl font-bold text-slate-800">Simulasi TKA</h2>
+          <p class="text-sm text-slate-500 mt-1">Pilih jenjang dan mata pelajaran untuk memulai simulasi SMPN 2 Banawa</p>
+        </div>
+
+        <div class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Jenjang Pendidikan:</label>
+            <input type="text" readonly value="SMP/MTs/Sederajat — SMPN 2 Banawa" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-sm font-medium text-slate-700" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Jenis Mata Pelajaran:</label>
+            <input type="text" readonly value="Mata Pelajaran Wajib" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-slate-50 text-sm font-medium text-slate-700" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1.5">Mata Pelajaran:</label>
+            <select id="portal-mapel-select" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#2c629e]">
+              <option value="">Pilih mata pelajaran...</option>
+              <option value="LITERASI">Literasi Membaca (Bahasa Indonesia)</option>
+              <option value="NUMERASI">Numerasi (Matematika)</option>
+            </select>
+          </div>
+
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button onclick="goToLogin('siswa')" class="w-full bg-[#2c629e] hover:bg-[#1f4f85] text-white font-bold py-2.5 rounded-lg text-sm transition">
+              Masuk Simulasi Siswa
+            </button>
+            <button onclick="goToLogin('guru')" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-300 font-bold py-2.5 rounded-lg text-sm transition">
+              Login Guru / Monitoring
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-slate-100 text-center text-[11px] text-slate-400">
+          Copyright &copy; 2026 SMPN 2 Banawa. Diadaptasi untuk Simulasi TKA.
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. LOGIN SISWA & GURU -->
+    <section id="login-view" class="hidden max-w-md mx-auto pt-8">
+      <div class="tka-card rounded-xl p-6 sm:p-8 border border-slate-200">
+        <div class="flex border-b border-slate-200 mb-6 pb-2">
+          <button onclick="switchLoginTab('siswa')" id="tab-btn-siswa" class="flex-1 pb-2 text-sm font-bold border-b-2 border-[#2c629e] text-[#2c629e]">Login Siswa</button>
+          <button onclick="switchLoginTab('guru')" id="tab-btn-guru" class="flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500">Login Guru</button>
+        </div>
+
+        <form id="login-form-siswa" onsubmit="handleLoginSiswa(event)" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">NISN</label>
+            <input type="text" id="nisn" required class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium" placeholder="Contoh: 0081234567" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Token Ujian</label>
+            <input type="text" id="token" required class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium" placeholder="Masukkan token ujian" />
+          </div>
+          <div id="login-error-siswa" class="hidden text-xs text-red-700 bg-red-50 p-3 rounded-lg border border-red-200 font-semibold"></div>
+          <button type="submit" class="w-full bg-[#2c629e] hover:bg-[#1f4f85] text-white font-bold py-2.5 rounded-lg text-sm">Masuk Simulasi</button>
+        </form>
+
+        <form id="login-form-guru" onsubmit="handleLoginGuru(event)" class="hidden space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Username / NIP</label>
+            <input type="text" id="guru-id" required class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium" placeholder="Contoh: GURU2026" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Token / Password</label>
+            <input type="password" id="guru-pass" required class="w-full px-4 py-2.5 border border-slate-300 rounded-lg text-sm font-medium" placeholder="Masukkan password" />
+          </div>
+          <div id="login-error-guru" class="hidden text-xs text-red-700 bg-red-50 p-3 rounded-lg border border-red-200 font-semibold"></div>
+          <button type="submit" class="w-full bg-indigo-700 hover:bg-indigo-800 text-white font-bold py-2.5 rounded-lg text-sm">Masuk Dashboard Guru</button>
+        </form>
+
+        <button onclick="showView('portal-view')" class="mt-4 w-full text-xs font-bold text-slate-500 hover:text-slate-800">← Kembali ke Pemilihan Simulasi</button>
+      </div>
+    </section>
+
+    <!-- 3. DASHBOARD SISWA -->
+    <section id="dashboard-view" class="hidden space-y-5">
+      <div class="tka-card rounded-xl p-6 border border-slate-200 flex flex-wrap justify-between items-center gap-4">
+        <div>
+          <h3 class="text-xl font-bold text-slate-800">Dashboard Siswa — SMPN 2 Banawa</h3>
+          <p class="text-sm text-slate-500">Mapel terpilih: <strong id="selected-mapel-label" class="text-[#2c629e]">Semua Mapel</strong></p>
+        </div>
+        <button onclick="showView('portal-view')" class="bg-slate-100 hover:bg-slate-200 text-slate-800 px-4 py-2 rounded-lg text-xs font-bold">Ganti Mapel</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h4 class="font-bold text-[#2c629e] mb-1">Materi & Modul</h4>
+            <p class="text-xs text-slate-500 mb-4">Bahan ajar sesuai tingkat kelas.</p>
+          </div>
+          <button onclick="openMateri()" class="bg-slate-100 hover:bg-slate-200 text-slate-900 font-bold py-2 rounded-lg text-xs">Buka Materi</button>
+        </div>
+        <div class="tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h4 class="font-bold text-[#2c629e] mb-1">LKPD Siswa</h4>
+            <p class="text-xs text-slate-500 mb-4">Lembar kerja per mata pelajaran.</p>
+          </div>
+          <button onclick="openLKPD()" class="bg-[#2c629e] hover:bg-[#1f4f85] text-white font-bold py-2 rounded-lg text-xs">Buka LKPD</button>
+        </div>
+        <div class="tka-card rounded-xl p-5 border border-slate-200 flex flex-col justify-between">
+          <div>
+            <h4 class="font-bold text-emerald-700 mb-1">Mulai Simulasi CBT</h4>
+            <p class="text-xs text-slate-500 mb-4">Timer otomatis 120 menit.</p>
+          </div>
+          <button onclick="openCBTSelect()" class="bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-2 rounded-lg text-xs">Mulai Ujian</button>
+        </div>
+      </div>
+
+      <div id="quick-certificate-box" class="hidden tka-card rounded-xl p-4 border-2 border-emerald-500 flex flex-wrap justify-between items-center gap-3">
+        <div class="text-sm">
+          <strong class="text-emerald-700">Sertifikat Tersedia:</strong>
+          <span id="cert-box-name"></span> • <span id="cert-box-mapel"></span> • Nilai <strong id="cert-box-score"></strong>
+        </div>
+        <button onclick="openCertificateModal(lastFinishedExamResult)" class="bg-emerald-700 text-white px-4 py-2 rounded-lg text-xs font-bold">Cetak Sertifikat</button>
+      </div>
+    </section>
+
+    <!-- 4. DASHBOARD GURU -->
+    <section id="guru-dashboard-view" class="hidden space-y-5">
+      <div class="tka-card rounded-xl p-6 border border-slate-200 flex flex-wrap justify-between items-center gap-4">
+        <div>
+          <h3 class="text-xl font-bold text-slate-800">Dashboard Monitoring Guru — SMPN 2 Banawa</h3>
+          <p class="text-sm text-slate-500">Log aktivitas dan rekap nilai CBT tersinkronisasi ke Google Sheets.</p>
+        </div>
+        <button onclick="refreshTeacherData()" class="bg-[#2c629e] text-white px-4 py-2 rounded-lg text-xs font-bold">Perbarui Data</button>
+      </div>
+
+      <div class="flex gap-2">
+        <button onclick="switchTeacherTab('log')" id="tab-guru-log" class="px-4 py-2 rounded-lg text-xs font-bold bg-[#2c629e] text-white">Log Aktivitas</button>
+        <button onclick="switchTeacherTab('nilai')" id="tab-guru-nilai" class="px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800">Rekap Nilai</button>
+      </div>
+
+      <div id="panel-guru-log" class="tka-card rounded-xl p-6 border border-slate-200 space-y-3">
+        <div class="flex justify-between items-center gap-3 flex-wrap">
+          <h4 class="font-bold text-sm">Log Aktivitas Siswa</h4>
+          <select id="filter-mapel-log" onchange="renderTeacherLog()" class="px-3 py-1.5 border rounded-lg text-xs font-bold">
+            <option value="Semua">Semua Mapel</option>
+          </select>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead><tr class="bg-slate-100 border-b"><th class="p-2.5">NISN</th><th class="p-2.5">Nama</th><th class="p-2.5">Kelas</th><th class="p-2.5">Mapel</th><th class="p-2.5">Aktivitas</th><th class="p-2.5">Waktu</th></tr></thead>
+            <tbody id="table-log-siswa" class="divide-y"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="panel-guru-nilai" class="hidden tka-card rounded-xl p-6 border border-slate-200 space-y-3">
+        <div class="flex justify-between items-center gap-3 flex-wrap">
+          <h4 class="font-bold text-sm">Rekap Nilai CBT</h4>
+          <select id="filter-mapel-nilai" onchange="renderTeacherNilai()" class="px-3 py-1.5 border rounded-lg text-xs font-bold">
+            <option value="Semua">Semua Mapel</option>
+          </select>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead><tr class="bg-slate-100 border-b"><th class="p-2.5">NISN</th><th class="p-2.5">Nama</th><th class="p-2.5">Kelas</th><th class="p-2.5">Mapel</th><th class="p-2.5">Nilai</th><th class="p-2.5">Aksi</th></tr></thead>
+            <tbody id="table-rekap-nilai" class="divide-y"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MATERI / LKPD / PILIH CBT / CBT -->
+    <section id="materi-view" class="hidden tka-card rounded-xl p-6 border border-slate-200 space-y-4">
+      <div class="flex justify-between items-center border-b pb-3">
+        <h3 class="font-bold text-lg">Materi & Modul</h3>
+        <button onclick="backToDashboard()" class="bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold">Kembali</button>
+      </div>
+      <div id="materi-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <section id="lkpd-view" class="hidden tka-card rounded-xl p-6 border border-slate-200 space-y-4">
+      <div class="flex justify-between items-center border-b pb-3">
+        <h3 class="font-bold text-lg">LKPD Siswa</h3>
+        <button onclick="backToDashboard()" class="bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold">Kembali</button>
+      </div>
+      <div id="lkpd-container" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <section id="cbt-select-view" class="hidden max-w-md mx-auto tka-card rounded-xl p-6 border border-slate-200 space-y-4">
+      <h3 class="font-bold text-lg text-center">Pilih Mata Pelajaran CBT</h3>
+      <p id="cbt-select-info" class="text-xs text-center text-slate-500">Memeriksa soal...</p>
+      <div id="cbt-mapel-container" class="space-y-2.5"></div>
+      <button onclick="backToDashboard()" class="w-full bg-slate-100 py-2.5 rounded-lg text-xs font-bold">Kembali</button>
+    </section>
+
+    <section id="cbt-view" class="hidden tka-card rounded-xl p-6 border border-slate-200 space-y-5">
+      <div class="flex flex-wrap justify-between items-center gap-3 border-b pb-3">
+        <div>
+          <h3 id="cbt-title-header" class="font-bold text-lg">Simulasi CBT</h3>
+          <p id="cbt-level-info" class="text-xs text-slate-500"></p>
+        </div>
+        <div id="timer" class="bg-amber-100 text-amber-900 font-bold px-4 py-2 rounded-lg text-xs border border-amber-300">120:00</div>
+      </div>
+      <div id="question-container"></div>
+      <div class="flex justify-between items-center pt-4 border-t">
+        <button onclick="prevQuestion()" id="btn-prev" class="bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold">Sebelumnya</button>
+        <span id="question-counter" class="text-xs font-bold">1 / 1</span>
+        <div class="flex gap-2">
+          <button onclick="nextQuestion()" id="btn-next" class="bg-[#2c629e] text-white px-4 py-2 rounded-lg text-xs font-bold">Berikutnya</button>
+          <button onclick="submitCBT()" id="btn-submit" class="hidden bg-emerald-700 text-white px-5 py-2 rounded-lg text-xs font-bold">Kumpulkan</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Sertifikat -->
+  <div id="certificate-modal" class="hidden fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+    <div id="certificate-card" class="bg-white w-full max-w-3xl rounded-xl p-8 border-4 border-[#1f4f85] space-y-5 text-center">
+      <div class="border-b-2 border-[#1f4f85] pb-3">
+        <h2 class="text-2xl font-extrabold text-[#1f4f85]">SERTIFIKAT SIMULASI TKA</h2>
+        <p class="text-xs font-bold text-slate-500">SMPN 2 BANAWA • KABUPATEN DONGGALA • TAHUN 2026</p>
+      </div>
+      <div class="space-y-1.5 py-3">
+        <p class="text-xs text-slate-500">Diberikan kepada:</p>
+        <h3 id="cert-name" class="text-3xl font-extrabold text-slate-900"></h3>
+        <p class="text-xs font-semibold text-slate-600">NISN: <span id="cert-nisn"></span> • Kelas: <span id="cert-kelas"></span></p>
+        <p class="text-sm pt-2">Mata Pelajaran: <strong id="cert-mapel"></strong></p>
+        <p id="cert-score" class="text-4xl font-extrabold text-emerald-700"></p>
+      </div>
+      <div class="flex justify-end gap-2 no-print pt-3 border-t">
+        <button onclick="window.print()" class="bg-[#2c629e] text-white px-4 py-2 rounded-lg text-xs font-bold">Cetak / PDF</button>
+        <button onclick="closeCertificateModal()" class="bg-slate-200 px-4 py-2 rounded-lg text-xs font-bold">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const EXTERNAL_SCRIPT_URL = 'https://script.google.com/macros/s/AYwcFuoAI_2iTAkQGADWG8tYLRwR8X5vf1I2_qX7DvEHcKaJWQdQFlCx3uBWlTCvV0pG1a7SBAZSaleBI921pHI2SGoaN/exec';
+    const HAS_GAS_BRIDGE = !!(window.google && google.script && google.script.run);
+
+    let currentUser = null, currentRole = null, preferredMapel = '';
+    let allQuestions = [], activeQuestions = [], currentQuestionIdx = 0, userAnswers = {};
+    let activeMapel = '', timerInterval = null, remainingSeconds = 120 * 60;
+    let teacherLogs = [], teacherScores = [], lastFinishedExamResult = null;
+
+    const VIEWS = ['portal-view','login-view','dashboard-view','guru-dashboard-view','materi-view','lkpd-view','cbt-select-view','cbt-view'];
+    function showView(id) {
+      VIEWS.forEach(v => document.getElementById(v).classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function goToLogin(role) {
+      preferredMapel = document.getElementById('portal-mapel-select').value || '';
+      showView('login-view');
+      switchLoginTab(role);
+    }
+
+    function switchLoginTab(tab) {
+      const isSiswa = tab === 'siswa';
+      document.getElementById('login-form-siswa').classList.toggle('hidden', !isSiswa);
+      document.getElementById('login-form-guru').classList.toggle('hidden', isSiswa);
+      document.getElementById('tab-btn-siswa').className = isSiswa ? 'flex-1 pb-2 text-sm font-bold border-b-2 border-[#2c629e] text-[#2c629e]' : 'flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500';
+      document.getElementById('tab-btn-guru').className = !isSiswa ? 'flex-1 pb-2 text-sm font-bold border-b-2 border-[#2c629e] text-[#2c629e]' : 'flex-1 pb-2 text-sm font-bold border-b-2 border-transparent text-slate-500';
+    }
+
+    function runGas(fnName, ...args) {
+      return new Promise((resolve, reject) => {
+        google.script.run.withSuccessHandler(resolve).withFailureHandler(e => reject(new Error(e.message || e)))[fnName](...args);
+      });
+    }
+
+    function jsonpRequest(params = {}, timeoutMs = 12000) {
+      return new Promise((resolve, reject) => {
+        const cb = 'tka_cb_' + Date.now() + '_' + Math.floor(Math.random() * 1e6);
+        const q = new URLSearchParams({ ...params, callback: cb }).toString();
+        const s = document.createElement('script');
+        const t = setTimeout(() => { cleanup(); reject(new Error('Timeout')); }, timeoutMs);
+        function cleanup() { clearTimeout(t); s.remove(); delete window[cb]; }
+        window[cb] = d => { cleanup(); resolve(d); };
+        s.onerror = () => { cleanup(); reject(new Error('Gagal akses API')); };
+        s.src = `${EXTERNAL_SCRIPT_URL}?${q}`;
+        document.body.appendChild(s);
+      });
+    }
+
+    async function callBackend(action, payload = {}) {
+      if (HAS_GAS_BRIDGE) {
+        if (action === 'ping') return { status: 'success' };
+        if (action === 'login') return runGas('apiLoginSiswa', payload.nisn, payload.token);
+        if (action === 'loginGuru') return runGas('apiLoginGuru', payload.username, payload.token);
+        if (action === 'soal') return runGas('apiGetSheetData', 'Soal');
+        if (action === 'materi') return runGas('apiGetSheetData', 'Materi');
+        if (action === 'lkpd') return runGas('apiGetSheetData', 'LKPD');
+        if (action === 'monitoringLog') return runGas('apiGetMonitoringLog');
+        if (action === 'monitoringNilai') return runGas('apiGetMonitoringNilai');
+        if (action === 'submitScore') return runGas('apiSubmitScore', payload);
+        if (action === 'logAktivitas') return runGas('apiLogAktivitas', payload);
+      }
+      return jsonpRequest({ action, ...payload });
+    }
+
+    async function checkApiHealth() {
+      const badge = document.getElementById('api-status-badge');
+      try {
+        const res = await callBackend('ping');
+        if (res && res.status === 'success') {
+          badge.textContent = HAS_GAS_BRIDGE ? 'Terhubung (GAS)' : 'Terhubung (API)';
+          badge.className = 'text-[11px] px-2.5 py-1 rounded-full bg-emerald-500/25 text-emerald-100 border border-emerald-300/40 font-semibold';
+          return;
+        }
+      } catch (_) {}
+      badge.textContent = 'Cek Akses Web App';
+      badge.className = 'text-[11px] px-2.5 py-1 rounded-full bg-rose-500/25 text-rose-100 border border-rose-300/40 font-semibold';
+    }
+
+    async function handleLoginSiswa(e) {
+      e.preventDefault();
+      const err = document.getElementById('login-error-siswa');
+      err.classList.add('hidden');
+      const nisn = document.getElementById('nisn').value.trim();
+      const token = document.getElementById('token').value.trim();
+      try {
+        const data = await callBackend('login', { nisn, token });
+        if (!data || data.status !== 'success') { err.textContent = data?.message || 'Login gagal'; err.classList.remove('hidden'); return; }
+        currentRole = 'siswa';
+        currentUser = { ...data.user, nisn };
+        document.getElementById('display-name').textContent = `${currentUser.name} (${currentUser.kelas})`;
+        document.getElementById('selected-mapel-label').textContent = preferredMapel || 'Semua Mapel';
+        document.getElementById('user-info').classList.remove('hidden');
+        document.getElementById('user-info').classList.add('flex');
+        showView('dashboard-view');
+      } catch (ex) { err.textContent = ex.message; err.classList.remove('hidden'); }
+    }
+
+    async function handleLoginGuru(e) {
+      e.preventDefault();
+      const err = document.getElementById('login-error-guru');
+      err.classList.add('hidden');
+      const username = document.getElementById('guru-id').value.trim();
+      const token = document.getElementById('guru-pass').value.trim();
+      try {
+        const data = await callBackend('loginGuru', { username, token });
+        if (!data || data.status !== 'success') { err.textContent = data?.message || 'Login gagal'; err.classList.remove('hidden'); return; }
+        currentRole = 'guru';
+        currentUser = { name: data.name, username };
+        document.getElementById('display-name').textContent = `Guru: ${currentUser.name}`;
+        document.getElementById('user-info').classList.remove('hidden');
+        document.getElementById('user-info').classList.add('flex');
+        showView('guru-dashboard-view');
+        await refreshTeacherData();
+      } catch (ex) { err.textContent = ex.message; err.classList.remove('hidden'); }
+    }
+
+    function logout() {
+      clearInterval(timerInterval);
+      currentUser = null; currentRole = null;
+      document.getElementById('user-info').classList.add('hidden');
+      showView('portal-view');
+    }
+
+    function backToDashboard() {
+      clearInterval(timerInterval);
+      showView(currentRole === 'guru' ? 'guru-dashboard-view' : 'dashboard-view');
+    }
+
+    async function openMateri() {
+      showView('materi-view');
+      const res = await callBackend('materi');
+      const rows = res?.status === 'success' ? (res.data || []).slice(1) : [];
+      document.getElementById('materi-container').innerHTML = rows.map(r => `
+        <div class="p-4 border rounded-lg space-y-1.5">
+          <span class="text-[11px] font-bold px-2 py-0.5 bg-blue-100 text-blue-800 rounded">${r[1]||''} • ${r[2]||''}</span>
+          <h4 class="font-bold text-sm">${r[3]||'Materi'}</h4>
+          <p class="text-xs text-slate-600">${r[4]||''}</p>
+          ${r[5] ? `<a href="${r[5]}" target="_blank" class="text-xs font-bold text-[#2c629e] underline">Buka Materi</a>` : ''}
+        </div>
+      `).join('') || '<p class="text-sm text-slate-500">Belum ada materi.</p>';
+    }
+
+    async function openLKPD() {
+      showView('lkpd-view');
+      const res = await callBackend('lkpd');
+      const rows = res?.status === 'success' ? (res.data || []).slice(1) : [];
+      document.getElementById('lkpd-container').innerHTML = rows.map(r => `
+        <div class="p-4 border rounded-lg space-y-1.5">
+          <span class="text-[11px] font-bold px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded">${r[1]||''} • ${r[2]||''}</span>
+          <h4 class="font-bold text-sm">${r[3]||'LKPD'}</h4>
+          <p class="text-xs text-slate-600">${r[4]||''}</p>
+          ${r[5] ? `<a href="${r[5]}" target="_blank" class="text-xs font-bold text-emerald-700 underline">Kerjakan LKPD</a>` : ''}
+        </div>
+      `).join('') || '<p class="text-sm text-slate-500">Belum ada LKPD.</p>';
+    }
+
+    async function openCBTSelect() {
+      showView('cbt-select-view');
+      const res = await callBackend('soal');
+      const rows = res?.status === 'success' ? (res.data || []).slice(1).filter(r => !r[1] || String(r[1]).trim() === String(currentUser.kelas).trim()) : [];
+      allQuestions = rows.map(r => ({
+        id: r[0], kelas: r[1], mapel: String(r[2]||'UMUM').trim().toUpperCase(),
+        pertanyaan: r[3], gambar: r[4], a: r[5], b: r[6], c: r[7], d: r[8],
+        kunci: String(r[9]||'').trim().toLowerCase()
+      }));
+      const mapels = [...new Set(allQuestions.map(q => q.mapel))];
+      document.getElementById('cbt-select-info').textContent = mapels.length ? `Kelas ${currentUser.kelas}` : 'Belum ada soal untuk kelas Anda.';
+      document.getElementById('cbt-mapel-container').innerHTML = mapels.map(m => `
+        <button onclick="startCBT('${m}')" class="w-full ${m === preferredMapel ? 'bg-emerald-700' : 'bg-[#2c629e]'} text-white font-bold py-2.5 rounded-lg text-sm">${m}</button>
+      `).join('');
+    }
+
+    function startCBT(mapel) {
+      activeMapel = mapel;
+      activeQuestions = allQuestions.filter(q => q.mapel === mapel);
+      currentQuestionIdx = 0; userAnswers = {}; remainingSeconds = 120 * 60;
+      document.getElementById('cbt-title-header').textContent = `Simulasi CBT — ${mapel}`;
+      document.getElementById('cbt-level-info').textContent = `${currentUser.name} • Kelas ${currentUser.kelas}`;
+      showView('cbt-view');
+      renderQuestion(); startTimer();
+      callBackend('logAktivitas', { nisn: currentUser.nisn, nama: currentUser.name, kelas: currentUser.kelas, mapel, aktivitas: `Mulai CBT ${mapel}` }).catch(() => {});
+    }
+
+    function startTimer() {
+      clearInterval(timerInterval);
+      const el = document.getElementById('timer');
+      const tick = () => {
+        const m = String(Math.floor(remainingSeconds / 60)).padStart(2, '0');
+        const s = String(remainingSeconds % 60).padStart(2, '0');
+        el.textContent = `${m}:${s}`;
+        if (remainingSeconds <= 0) { clearInterval(timerInterval); submitCBT(); }
+        remainingSeconds--;
+      };
+      tick(); timerInterval = setInterval(tick, 1000);
+    }
+
+    function renderQuestion() {
+      const q = activeQuestions[currentQuestionIdx];
+      const opts = [['a', q.a], ['b', q.b], ['c', q.c], ['d', q.d]];
+      document.getElementById('question-container').innerHTML = `
+        <div class="space-y-4">
+          <p class="font-semibold text-sm sm:text-base leading-relaxed">${q.pertanyaan}</p>
+          ${q.gambar ? `<img src="${q.gambar}" alt="Gambar soal" class="max-h-60 rounded-lg border object-contain" />` : ''}
+          <div class="space-y-2">
+            ${opts.map(([k, t]) => `
+              <label class="flex items-center gap-3 p-3 border rounded-lg cursor-pointer text-sm ${userAnswers[currentQuestionIdx] === k ? 'border-[#2c629e] bg-blue-50 font-bold' : ''}">
+                <input type="radio" name="opt" value="${k}" ${userAnswers[currentQuestionIdx] === k ? 'checked' : ''} onchange="selectAnswer('${k}')" />
+                <span><strong class="uppercase">${k}.</strong> ${t}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      document.getElementById('question-counter').textContent = `${currentQuestionIdx + 1} / ${activeQuestions.length}`;
+      document.getElementById('btn-prev').disabled = currentQuestionIdx === 0;
+      const last = currentQuestionIdx === activeQuestions.length - 1;
+      document.getElementById('btn-next').classList.toggle('hidden', last);
+      document.getElementById('btn-submit').classList.toggle('hidden', !last);
+    }
+
+    function selectAnswer(k) { userAnswers[currentQuestionIdx] = k; renderQuestion(); }
+    function prevQuestion() { if (currentQuestionIdx > 0) { currentQuestionIdx--; renderQuestion(); } }
+    function nextQuestion() { if (currentQuestionIdx < activeQuestions.length - 1) { currentQuestionIdx++; renderQuestion(); } }
+
+    async function submitCBT() {
+      clearInterval(timerInterval);
+      let benar = 0;
+      activeQuestions.forEach((q, i) => { if ((userAnswers[i] || '').toLowerCase() === q.kunci) benar++; });
+      const score = activeQuestions.length ? Math.round((benar / activeQuestions.length) * 100) : 0;
+
+      await callBackend('submitScore', { nisn: currentUser.nisn, nama: currentUser.name, kelas: currentUser.kelas, mapel: activeMapel, score });
+      lastFinishedExamResult = { nama: currentUser.name, nisn: currentUser.nisn, kelas: currentUser.kelas, mapel: activeMapel, score };
+
+      document.getElementById('cert-box-name').textContent = currentUser.name;
+      document.getElementById('cert-box-mapel').textContent = activeMapel;
+      document.getElementById('cert-box-score').textContent = score;
+      document.getElementById('quick-certificate-box').classList.remove('hidden');
+
+      alert(`Ujian selesai! Nilai Anda: ${score} (${benar}/${activeQuestions.length} benar)`);
+      backToDashboard();
+    }
+
+    function switchTeacherTab(tab) {
+      const isLog = tab === 'log';
+      document.getElementById('panel-guru-log').classList.toggle('hidden', !isLog);
+      document.getElementById('panel-guru-nilai').classList.toggle('hidden', isLog);
+      document.getElementById('tab-guru-log').className = isLog ? 'px-4 py-2 rounded-lg text-xs font-bold bg-[#2c629e] text-white' : 'px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800';
+      document.getElementById('tab-guru-nilai').className = !isLog ? 'px-4 py-2 rounded-lg text-xs font-bold bg-[#2c629e] text-white' : 'px-4 py-2 rounded-lg text-xs font-bold bg-white text-slate-800';
+    }
+
+    async function refreshTeacherData() {
+      const [logRes, nilaiRes] = await Promise.all([callBackend('monitoringLog'), callBackend('monitoringNilai')]);
+      teacherLogs = logRes?.status === 'success' ? (logRes.data || []).slice(1) : [];
+      teacherScores = nilaiRes?.status === 'success' ? (nilaiRes.data || []).slice(1) : [];
+      fillFilter('filter-mapel-log', teacherLogs.map(r => r[4]));
+      fillFilter('filter-mapel-nilai', teacherScores.map(r => r[4]));
+      renderTeacherLog(); renderTeacherNilai();
+    }
+
+    function fillFilter(id, vals) {
+      const uniq = [...new Set(vals.map(v => String(v || '').trim()).filter(Boolean))];
+      document.getElementById(id).innerHTML = '<option value="Semua">Semua Mapel</option>' + uniq.map(m => `<option value="${m}">${m}</option>`).join('');
+    }
+
+    function renderTeacherLog() {
+      const f = document.getElementById('filter-mapel-log').value;
+      const rows = f === 'Semua' ? teacherLogs : teacherLogs.filter(r => String(r[4]) === f);
+      document.getElementById('table-log-siswa').innerHTML = rows.map(r => `
+        <tr><td class="p-2.5">${r[1]||''}</td><td class="p-2.5">${r[2]||''}</td><td class="p-2.5">${r[3]||''}</td><td class="p-2.5">${r[4]||''}</td><td class="p-2.5">${r[5]||''}</td><td class="p-2.5">${r[0]||''}</td></tr>
+      `).join('') || '<tr><td colspan="6" class="p-4 text-center text-slate-400">Belum ada data.</td></tr>';
+    }
+
+    function renderTeacherNilai() {
+      const f = document.getElementById('filter-mapel-nilai').value;
+      const rows = f === 'Semua' ? teacherScores : teacherScores.filter(r => String(r[4]) === f);
+      document.getElementById('table-rekap-nilai').innerHTML = rows.map(r => {
+        const p = encodeURIComponent(JSON.stringify({ nisn: r[1], nama: r[2], kelas: r[3], mapel: r[4], score: r[5] }));
+        return `<tr><td class="p-2.5">${r[1]||''}</td><td class="p-2.5">${r[2]||''}</td><td class="p-2.5">${r[3]||''}</td><td class="p-2.5">${r[4]||''}</td><td class="p-2.5 font-bold text-emerald-700">${r[5]??''}</td><td class="p-2.5"><button onclick="openCertificateModal(JSON.parse(decodeURIComponent('${p}')))" class="bg-[#2c629e] text-white px-2.5 py-1 rounded text-[11px] font-bold">Sertifikat</button></td></tr>`;
+      }).join('') || '<tr><td colspan="6" class="p-4 text-center text-slate-400">Belum ada data.</td></tr>';
+    }
+
+    function openCertificateModal(res) {
+      if (!res) return;
+      document.getElementById('cert-name').textContent = res.nama || '';
+      document.getElementById('cert-nisn').textContent = res.nisn || '';
+      document.getElementById('cert-kelas').textContent = res.kelas || '';
+      document.getElementById('cert-mapel').textContent = res.mapel || '';
+      document.getElementById('cert-score').textContent = res.score ?? 0;
+      document.getElementById('certificate-modal').classList.remove('hidden');
+    }
+
+    function closeCertificateModal() { document.getElementById('certificate-modal').classList.add('hidden'); }
+
+    checkApiHealth();
+  </script>
 </body>
 </html>
